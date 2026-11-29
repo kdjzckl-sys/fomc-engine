@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T04:12:50.392Z",
+  "generated_at": "2026-11-29T21:43:59.613Z",
   "engine": {
-    "trained": "2026-11-28T04:06:47",
+    "trained": "2026-11-29T21:39:13",
     "train_to": "2026-10-28",
     "n_meetings": 294
   },
@@ -9,21 +9,21 @@
     "meeting": "2026-12-09",
     "start": "2026-12-08",
     "sep": true,
-    "days_away": 11,
+    "days_away": 10,
     "current_target_upper": 4,
     "probs": {
-      "cut50+": 0.0000030919256958452547,
-      "cut25": 0.00008921393949058315,
-      "hold": 0.30905130757174737,
-      "hike25": 0.6775675172144799,
-      "hike50+": 0.013288869348586307
+      "cut50+": 0.0000029898051459167006,
+      "cut25": 0.00008626763215044182,
+      "hold": 0.30192762126343753,
+      "hike25": 0.6842465875287528,
+      "hike50+": 0.013736533770513315
     },
-    "p_cut": 0.0000923058651864284,
-    "p_hold": 0.30905130757174737,
-    "p_hike": 0.6908563865630662,
-    "expected_bp": 17.76731867080539,
-    "implied_target_upper": 4.178,
-    "latent": 4.471226759989384,
+    "p_cut": 0.00008925743729635852,
+    "p_hold": 0.30192762126343753,
+    "p_hike": 0.6979831212992661,
+    "expected_bp": 17.96235449525052,
+    "implied_target_upper": 4.18,
+    "latent": 4.50481274475946,
     "drivers_tightening": [
       {
         "feature": "ff_exp_move_bp",
@@ -190,8 +190,8 @@
       "credit_chg": -0.015000000000000124,
       "vix": 27.25888888888889,
       "nfci": -0.444,
-      "equity_3m": -10.732243283004205,
-      "equity_drawdown": -14.543862312494726,
+      "equity_3m": -8.674442431346396,
+      "equity_drawdown": -12.573926925071078,
       "oil_yoy": 48.8840679875083,
       "ff_exp_move_bp": 24.65913391113279,
       "ff_p_cut": 0.014875,
@@ -200,11 +200,11 @@
       "days_since_prev": 42
     },
     "model": {
-      "trained": "2026-11-28T04:06:47",
+      "trained": "2026-11-29T21:39:13",
       "n_meetings": 294,
       "train_to": "2026-10-28"
     },
-    "as_of": "2026-11-28T04:12:49",
+    "as_of": "2026-11-29T21:43:58",
     "market": {
       "exp_move_bp": 24.65913391113279,
       "source": "futures",
@@ -220,8 +220,8 @@
     },
     "model_call": "hike",
     "handoff": {
-      "horizon_days": 10,
-      "days_to_meeting": 11,
+      "horizon_days": 9,
+      "days_to_meeting": 10,
       "handoff_days": 28,
       "handoff_date": "2026-11-10",
       "headline_source": "market",
@@ -333,21 +333,21 @@
       "meeting": "2026-12-09",
       "start": "2026-12-08",
       "sep": true,
-      "days_away": 11,
+      "days_away": 10,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 0.0000030919256958452547,
-        "cut25": 0.00008921393949058315,
-        "hold": 0.30905130757174737,
-        "hike25": 0.6775675172144799,
-        "hike50+": 0.013288869348586307
+        "cut50+": 0.0000029898051459167006,
+        "cut25": 0.00008626763215044182,
+        "hold": 0.30192762126343753,
+        "hike25": 0.6842465875287528,
+        "hike50+": 0.013736533770513315
       },
-      "p_cut": 0.0000923058651864284,
-      "p_hold": 0.30905130757174737,
-      "p_hike": 0.6908563865630662,
-      "expected_bp": 17.76731867080539,
-      "implied_target_upper": 4.178,
-      "latent": 4.471226759989384,
+      "p_cut": 0.00008925743729635852,
+      "p_hold": 0.30192762126343753,
+      "p_hike": 0.6979831212992661,
+      "expected_bp": 17.96235449525052,
+      "implied_target_upper": 4.18,
+      "latent": 4.50481274475946,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -514,8 +514,8 @@
         "credit_chg": -0.015000000000000124,
         "vix": 27.25888888888889,
         "nfci": -0.444,
-        "equity_3m": -10.732243283004205,
-        "equity_drawdown": -14.543862312494726,
+        "equity_3m": -8.674442431346396,
+        "equity_drawdown": -12.573926925071078,
         "oil_yoy": 48.8840679875083,
         "ff_exp_move_bp": 24.65913391113279,
         "ff_p_cut": 0.014875,
@@ -524,11 +524,11 @@
         "days_since_prev": 42
       },
       "model": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-28T04:12:49",
+      "as_of": "2026-11-29T21:43:58",
       "market": {
         "exp_move_bp": 24.65913391113279,
         "source": "futures",
@@ -544,8 +544,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 10,
-        "days_to_meeting": 11,
+        "horizon_days": 9,
+        "days_to_meeting": 10,
         "handoff_days": 28,
         "handoff_date": "2026-11-10",
         "headline_source": "market",
@@ -657,21 +657,21 @@
       "meeting": "2027-01-27",
       "start": "2027-01-26",
       "sep": false,
-      "days_away": 60,
+      "days_away": 59,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 6.681539813744924e-7,
-        "cut25": 0.000019280205367212736,
-        "hold": 0.08815227263718148,
-        "hike25": 0.853160658445645,
-        "hike50+": 0.05866712055782486
+        "cut50+": 6.46094754231768e-7,
+        "cut25": 0.00001864367810352882,
+        "hold": 0.0854908291886517,
+        "hike25": 0.8539410043871147,
+        "hike50+": 0.06054887665137576
       },
-      "p_cut": 0.00001994835934858723,
-      "p_hold": 0.08815227263718148,
-      "p_hike": 0.9118277790034699,
-      "expected_bp": 24.995187731247164,
-      "implied_target_upper": 4.25,
-      "latent": 6.003259904073587,
+      "p_cut": 0.00001928977285776059,
+      "p_hold": 0.0854908291886517,
+      "p_hike": 0.9144898810384905,
+      "expected_bp": 25.132323427514123,
+      "implied_target_upper": 4.251,
+      "latent": 6.036832412741816,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -838,8 +838,8 @@
         "credit_chg": 0.10714285714285743,
         "vix": 27.25888888888889,
         "nfci": -0.444,
-        "equity_3m": -10.922391240061025,
-        "equity_drawdown": -14.543862312494726,
+        "equity_3m": -8.868973680225068,
+        "equity_drawdown": -12.573926925071078,
         "oil_yoy": 47.33849598994826,
         "ff_exp_move_bp": 41.00009155273439,
         "ff_p_cut": 0.014875,
@@ -848,11 +848,11 @@
         "days_since_prev": 91
       },
       "model": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-28T04:12:49",
+      "as_of": "2026-11-29T21:43:58",
       "market": {
         "exp_move_bp": 41.00009155273439,
         "source": "futures",
@@ -868,8 +868,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 59,
-        "days_to_meeting": 60,
+        "horizon_days": 58,
+        "days_to_meeting": 59,
         "handoff_days": 28,
         "handoff_date": "2026-12-29",
         "headline_source": "model",
@@ -968,21 +968,21 @@
       "meeting": "2027-03-17",
       "start": "2027-03-16",
       "sep": false,
-      "days_away": 109,
+      "days_away": 108,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 5.29408771165502e-9,
-        "cut25": 1.527688545091861e-7,
-        "hold": 0.0007654396426396322,
-        "hike25": 0.11202868132087684,
-        "hike50+": 0.8872057209735413
+        "cut50+": 5.151723101315799e-9,
+        "cut25": 1.4866071042780944e-7,
+        "hold": 0.0007448713559639269,
+        "hike25": 0.1093500131535553,
+        "hike50+": 0.8899049616780472
       },
-      "p_cut": 1.5806294222084114e-7,
-      "p_hold": 0.0007654396426396322,
-      "p_hike": 0.9992344022944182,
-      "expected_bp": 58.25107044376641,
-      "implied_target_upper": 4.583,
-      "latent": 10.84118855315352,
+      "p_cut": 1.5381243352912524e-7,
+      "p_hold": 0.0007448713559639269,
+      "p_hike": 0.9992549748316025,
+      "expected_bp": 58.35280639521638,
+      "implied_target_upper": 4.584,
+      "latent": 10.868447983593713,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1150,7 +1150,7 @@
         "vix": 27.25888888888889,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -14.543862312494726,
+        "equity_drawdown": -12.573926925071078,
         "oil_yoy": 7.563444031938138,
         "ff_exp_move_bp": 107.39238412039623,
         "ff_p_cut": 0.014875,
@@ -1159,11 +1159,11 @@
         "days_since_prev": 140
       },
       "model": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-28T04:12:49",
+      "as_of": "2026-11-29T21:43:58",
       "market": {
         "exp_move_bp": 107.39238412039623,
         "source": "futures",
@@ -1179,8 +1179,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 108,
-        "days_to_meeting": 109,
+        "horizon_days": 107,
+        "days_to_meeting": 108,
         "handoff_days": 28,
         "handoff_date": "2027-02-16",
         "headline_source": "model",
@@ -1279,21 +1279,21 @@
       "meeting": "2027-04-28",
       "start": "2027-04-27",
       "sep": false,
-      "days_away": 151,
+      "days_away": 150,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 1.8070273011898076e-7,
-        "cut25": 0.000005214421448508259,
-        "hold": 0.025480222130687034,
-        "hike25": 0.7872297741467295,
-        "hike50+": 0.1872846085984049
+        "cut50+": 1.7584340953900028e-7,
+        "cut25": 0.000005074199923286927,
+        "hold": 0.02481203550545988,
+        "hike25": 0.7837135611172127,
+        "hike50+": 0.1914691533339946
       },
-      "p_cut": 0.000005395124178627239,
-      "p_hold": 0.025480222130687034,
-      "p_hike": 0.9745143827451344,
-      "expected_bp": 31.3858907366117,
-      "implied_target_upper": 4.314,
-      "latent": 7.310925743481601,
+      "p_cut": 0.000005250043332825927,
+      "p_hold": 0.02481203550545988,
+      "p_hike": 0.9751827144512073,
+      "expected_bp": 31.559523266093805,
+      "implied_target_upper": 4.316,
+      "latent": 7.338185173921794,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1403,11 +1403,11 @@
           "beta": 0.2834965577651415
         },
         {
-          "feature": "equity_drawdown",
-          "value": -14.543862312494726,
-          "z": -0.46392288559259887,
-          "contribution": -0.07836594246241109,
-          "beta": 0.16892019104060618
+          "feature": "months_since_move",
+          "value": 7.260183968462549,
+          "z": -0.2561116970784713,
+          "contribution": -0.07638232797535846,
+          "beta": 0.2982383422806156
         }
       ],
       "features": {
@@ -1461,7 +1461,7 @@
         "vix": 27.25888888888889,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -14.543862312494726,
+        "equity_drawdown": -12.573926925071078,
         "oil_yoy": -7.585357114767854,
         "ff_exp_move_bp": 63.00021362304689,
         "ff_p_cut": 0.014875,
@@ -1470,11 +1470,11 @@
         "days_since_prev": 182
       },
       "model": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-28T04:12:50",
+      "as_of": "2026-11-29T21:43:59",
       "market": {
         "exp_move_bp": 63.00021362304689,
         "source": "futures",
@@ -1490,8 +1490,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 150,
-        "days_to_meeting": 151,
+        "horizon_days": 149,
+        "days_to_meeting": 150,
         "handoff_days": 28,
         "handoff_date": "2027-03-30",
         "headline_source": "model",
@@ -1590,21 +1590,21 @@
       "meeting": "2027-06-09",
       "start": "2027-06-08",
       "sep": false,
-      "days_away": 193,
+      "days_away": 192,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 1.4199458607412411e-8,
-        "cut25": 4.09746601773583e-7,
-        "hold": 0.002050371476215791,
-        "hike25": 0.25223225425216833,
-        "hike50+": 0.7457169503255555
+        "cut50+": 1.381761748874262e-8,
+        "cut25": 3.987280101094904e-7,
+        "hold": 0.001995344496866553,
+        "hike25": 0.24715298082145012,
+        "hike50+": 0.7508512621360557
       },
-      "p_cut": 4.239460603809954e-7,
-      "p_hold": 0.002050371476215791,
-      "p_hike": 0.9979492045777238,
-      "expected_bp": 52.91310462052022,
-      "implied_target_upper": 4.529,
-      "latent": 9.854575378399222,
+      "p_cut": 4.12545627598233e-7,
+      "p_hold": 0.001995344496866553,
+      "p_hike": 0.9980042429575058,
+      "expected_bp": 53.107017572238384,
+      "implied_target_upper": 4.531,
+      "latent": 9.881834808839415,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1714,11 +1714,11 @@
           "beta": 0.2834965577651415
         },
         {
-          "feature": "equity_drawdown",
-          "value": -14.543862312494726,
-          "z": -0.46392288559259887,
-          "contribution": -0.07836594246241109,
-          "beta": 0.16892019104060618
+          "feature": "zlb",
+          "value": 0,
+          "z": -0.568525443902062,
+          "contribution": -0.054725129966012254,
+          "beta": 0.09625801369663864
         }
       ],
       "features": {
@@ -1772,7 +1772,7 @@
         "vix": 27.25888888888889,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -14.543862312494726,
+        "equity_drawdown": -12.573926925071078,
         "oil_yoy": -8.434638732509669,
         "ff_exp_move_bp": 97.85749162946438,
         "ff_p_cut": 0.014875,
@@ -1781,11 +1781,11 @@
         "days_since_prev": 224
       },
       "model": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-28T04:12:50",
+      "as_of": "2026-11-29T21:43:59",
       "market": {
         "exp_move_bp": 97.85749162946438,
         "source": "futures",
@@ -1801,8 +1801,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 192,
-        "days_to_meeting": 193,
+        "horizon_days": 191,
+        "days_to_meeting": 192,
         "handoff_days": 28,
         "handoff_date": "2027-05-11",
         "headline_source": "model",
@@ -1899,7 +1899,7 @@
     }
   ],
   "watch": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "current_target_upper": 4,
     "current_range": "375-400",
     "effr_start": 3.88,
@@ -1911,7 +1911,7 @@
         "start": "2026-12-08",
         "sep": true,
         "effective": "2026-12-10",
-        "days_away": 11,
+        "days_away": 10,
         "contract": "ZQZ26",
         "contract_month": "2026-12",
         "contract_price": 95.945,
@@ -1964,7 +1964,7 @@
         "start": "2027-01-26",
         "sep": false,
         "effective": "2027-01-28",
-        "days_away": 60,
+        "days_away": 59,
         "contract": "ZQG27",
         "contract_month": "2027-02",
         "contract_price": 95.71,
@@ -2024,7 +2024,7 @@
         "start": "2027-03-16",
         "sep": false,
         "effective": "2027-03-18",
-        "days_away": 109,
+        "days_away": 108,
         "contract": "ZQH27",
         "contract_month": "2027-03",
         "contract_price": 95.635,
@@ -2091,7 +2091,7 @@
         "start": "2027-04-27",
         "sep": false,
         "effective": "2027-04-29",
-        "days_away": 151,
+        "days_away": 150,
         "contract": "ZQK27",
         "contract_month": "2027-05",
         "contract_price": 95.49,
@@ -2165,7 +2165,7 @@
         "start": "2027-06-08",
         "sep": false,
         "effective": "2027-06-10",
-        "days_away": 193,
+        "days_away": 192,
         "contract": "ZQM27",
         "contract_month": "2027-06",
         "contract_price": 95.435,
@@ -2246,7 +2246,7 @@
         "start": "2027-07-27",
         "sep": false,
         "effective": "2027-07-29",
-        "days_away": 242,
+        "days_away": 241,
         "contract": "ZQQ27",
         "contract_month": "2027-08",
         "contract_price": 95.405,
@@ -2334,7 +2334,7 @@
         "start": "2027-09-14",
         "sep": false,
         "effective": "2027-09-16",
-        "days_away": 291,
+        "days_away": 290,
         "contract": "ZQU27",
         "contract_month": "2027-09",
         "contract_price": 95.405,
@@ -2421,7 +2421,7 @@
         "start": "2027-10-26",
         "sep": false,
         "effective": "2027-10-28",
-        "days_away": 333,
+        "days_away": 332,
         "contract": "ZQX27",
         "contract_month": "2027-11",
         "contract_price": 95.435,
@@ -3058,7 +3058,7 @@
         ]
       },
       "meta": {
-        "trained": "2026-11-28T04:06:47",
+        "trained": "2026-11-29T21:39:13",
         "n_meetings": 294,
         "train_from": "1990-02-07",
         "train_to": "2026-10-28",
