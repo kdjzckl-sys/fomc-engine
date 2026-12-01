@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T21:43:59.613Z",
+  "generated_at": "2026-12-01T11:12:12.411Z",
   "engine": {
-    "trained": "2026-11-29T21:39:13",
+    "trained": "2026-12-01T11:06:19",
     "train_to": "2026-10-28",
     "n_meetings": 294
   },
@@ -9,77 +9,77 @@
     "meeting": "2026-12-09",
     "start": "2026-12-08",
     "sep": true,
-    "days_away": 10,
+    "days_away": 8,
     "current_target_upper": 4,
     "probs": {
-      "cut50+": 0.0000029898051459167006,
-      "cut25": 0.00008626763215044182,
-      "hold": 0.30192762126343753,
-      "hike25": 0.6842465875287528,
-      "hike50+": 0.013736533770513315
+      "cut50+": 0.000007910268298376326,
+      "cut25": 0.00021838264659537155,
+      "hold": 0.47621677998449263,
+      "hike25": 0.5160729577208382,
+      "hike50+": 0.007483969379775468
     },
-    "p_cut": 0.00008925743729635852,
-    "p_hold": 0.30192762126343753,
-    "p_hike": 0.6979831212992661,
-    "expected_bp": 17.96235449525052,
-    "implied_target_upper": 4.18,
-    "latent": 4.50481274475946,
+    "p_cut": 0.00022629291489374787,
+    "p_hold": 0.47621677998449263,
+    "p_hike": 0.5235569271006136,
+    "expected_bp": 13.363618071323387,
+    "implied_target_upper": 4.134,
+    "latent": 3.6966285569279633,
     "drivers_tightening": [
       {
         "feature": "ff_exp_move_bp",
-        "value": 24.65913391113279,
-        "z": 1.0059735462071575,
-        "contribution": 1.5859843823745758,
-        "beta": 1.5765666884126774
+        "value": 27.125301014293335,
+        "z": 1.1070923476358656,
+        "contribution": 1.5528057487746314,
+        "beta": 1.4025982133202908
       },
       {
         "feature": "mkt_3m",
-        "value": 0.46249999999999947,
-        "z": 1.7943842367838063,
-        "contribution": 1.3550908694552075,
-        "beta": 0.7551843365967295
+        "value": 0.4637500000000001,
+        "z": 1.79855370249806,
+        "contribution": 1.4491594681766338,
+        "beta": 0.8057360011902102
       },
       {
         "feature": "mkt_1y",
-        "value": 0.7062499999999998,
-        "z": 1.1995790253990393,
-        "contribution": 0.871726427492791,
-        "beta": 0.7266936225421344
+        "value": 0.7050000000000001,
+        "z": 1.196986365364929,
+        "contribution": 0.91629993961134,
+        "beta": 0.7655057451986804
       },
       {
         "feature": "mortgage_chg_6m",
         "value": 0.7540000000000004,
         "z": 1.3434959231063588,
-        "contribution": 0.5580445553203465,
-        "beta": 0.4153675092888008
-      },
-      {
-        "feature": "breakeven_5y",
-        "value": 2.2785714285714285,
-        "z": 0.6545528950639504,
-        "contribution": 0.5458252899875473,
-        "beta": 0.8338902693787944
+        "contribution": 0.5610125019972769,
+        "beta": 0.4175766314944478
       },
       {
         "feature": "ff_p_cut",
-        "value": 0.014875,
-        "z": -1.4741658354347933,
-        "contribution": 0.5388949216934352,
-        "beta": -0.3655592259296204
+        "value": 0.0146875,
+        "z": -1.4756026744999393,
+        "contribution": 0.5245009564686164,
+        "beta": -0.355448635010344
+      },
+      {
+        "feature": "breakeven_5y",
+        "value": 2.2421052631578946,
+        "z": 0.5728731055164475,
+        "contribution": 0.4885402948286852,
+        "beta": 0.8527897192664754
       },
       {
         "feature": "last_dir",
         "value": 1,
         "z": 1.2818116086944502,
-        "contribution": 0.5329656275490718,
-        "beta": 0.4157909196125222
+        "contribution": 0.4182185406937929,
+        "beta": 0.3262714566298526
       },
       {
         "feature": "mkt_2y",
-        "value": 0.8312499999999998,
-        "z": 0.6819271953731676,
-        "contribution": 0.40052596803064505,
-        "beta": 0.5873441780122396
+        "value": 0.8137499999999989,
+        "z": 0.6563278432405558,
+        "contribution": 0.37528628419364024,
+        "beta": 0.5717969884390401
       }
     ],
     "drivers_easing": [
@@ -87,63 +87,63 @@
         "feature": "sentiment",
         "value": 48,
         "z": -2.388536851668699,
-        "contribution": -0.767306523967003,
-        "beta": 0.32124541994440703
+        "contribution": -0.9164776183958528,
+        "beta": 0.38369833722916014
       },
       {
         "feature": "ff_p_hike",
-        "value": 0.97235,
+        "value": 0.9720125,
         "z": 5,
-        "contribution": -0.5621039886059688,
-        "beta": -0.11242079772119375
+        "contribution": -0.9094637740078924,
+        "beta": -0.18189275480157846
       },
       {
         "feature": "vacancy_ratio",
         "value": 1.0643746462931523,
         "z": 1.0322524651179195,
-        "contribution": -0.4300802728233622,
-        "beta": -0.41664252434043053
+        "contribution": -0.43219698685410324,
+        "beta": -0.4186931021809003
       },
       {
         "feature": "vix",
-        "value": 27.25888888888889,
-        "z": 1.0388325731204482,
-        "contribution": -0.2444334151379566,
-        "beta": -0.2352962560691824
-      },
-      {
-        "feature": "months_supply",
-        "value": 8,
-        "z": 1.0297548876688412,
-        "contribution": -0.15299122791729478,
-        "beta": -0.14857052852998473
+        "value": 27.358888888888888,
+        "z": 1.0521143842983134,
+        "contribution": -0.26847856099614725,
+        "beta": -0.25518001179615435
       },
       {
         "feature": "months_since_move",
         "value": 2.6609724047306176,
         "z": -0.5014753227971099,
-        "contribution": -0.14955916896564667,
-        "beta": 0.2982383422806156
+        "contribution": -0.14526117431820607,
+        "beta": 0.2896676420845074
       },
       {
-        "feature": "level",
-        "value": 4,
-        "z": 0.45962027496385277,
-        "contribution": -0.1092334842305209,
-        "beta": -0.23766028215163412
+        "feature": "months_supply",
+        "value": 8,
+        "z": 1.0297548876688412,
+        "contribution": -0.10893152365413518,
+        "beta": -0.10578393456401487
       },
       {
         "feature": "hpi_yoy",
         "value": 2.072123014063454,
         "z": -0.3738549425250116,
-        "contribution": -0.1059865893093256,
-        "beta": 0.2834965577651415
+        "contribution": -0.1009629405985467,
+        "beta": 0.2700591301980502
+      },
+      {
+        "feature": "level",
+        "value": 4,
+        "z": 0.45962027496385277,
+        "contribution": -0.10045617527176424,
+        "beta": -0.2185634114588716
       }
     ],
     "features": {
       "level": 4,
       "real_rate": 0.7819019321165097,
-      "taylor_gap": 0.33753830417729347,
+      "taylor_gap": 0.3379180493977234,
       "chg_12m": 0,
       "months_since_move": 2.6609724047306176,
       "last_dir": 1,
@@ -155,8 +155,8 @@
       "core_pce_accel": -1.2008416064364758,
       "core_cpi_yoy": 2.831107695845003,
       "cpi_yoy": 4.041089133330056,
-      "breakeven_5y": 2.2785714285714285,
-      "real_10y": 2.7363636363636363,
+      "breakeven_5y": 2.2421052631578946,
+      "real_10y": 2.747142857142857,
       "unrate": 4.1,
       "unrate_gap": -0.7000000000000002,
       "unrate_chg_6m": -0.20000000000000018,
@@ -178,124 +178,124 @@
       "newsales_yoy": -4.884667571234735,
       "months_supply": 8,
       "hpi_yoy": 2.072123014063454,
-      "mortgage_spread": 2.228545454545455,
+      "mortgage_spread": 2.232095238095239,
       "mortgage_chg_6m": 0.7540000000000004,
-      "mkt_3m": 0.46249999999999947,
-      "mkt_1y": 0.7062499999999998,
-      "mkt_2y": 0.8312499999999998,
-      "slope_10y2y": 0.275,
-      "slope_10y3m": 0.625,
-      "d_2y_intermeeting": -0.0600000000000005,
-      "credit_spread": 1.56,
-      "credit_chg": -0.015000000000000124,
-      "vix": 27.25888888888889,
+      "mkt_3m": 0.4637500000000001,
+      "mkt_1y": 0.7050000000000001,
+      "mkt_2y": 0.8137499999999989,
+      "slope_10y2y": 0.25666666666666665,
+      "slope_10y3m": 0.5683333333333332,
+      "d_2y_intermeeting": -0.04500000000000082,
+      "credit_spread": 1.57625,
+      "credit_chg": 0.0012499999999997513,
+      "vix": 27.358888888888888,
       "nfci": -0.444,
-      "equity_3m": -8.674442431346396,
-      "equity_drawdown": -12.573926925071078,
+      "equity_3m": -7.35085674837187,
+      "equity_drawdown": -11.306856657762044,
       "oil_yoy": 48.8840679875083,
-      "ff_exp_move_bp": 24.65913391113279,
-      "ff_p_cut": 0.014875,
-      "ff_p_hike": 0.97235,
+      "ff_exp_move_bp": 27.125301014293335,
+      "ff_p_cut": 0.0146875,
+      "ff_p_hike": 0.9720125,
       "is_sep": 1,
       "days_since_prev": 42
     },
     "model": {
-      "trained": "2026-11-29T21:39:13",
+      "trained": "2026-12-01T11:06:19",
       "n_meetings": 294,
       "train_to": "2026-10-28"
     },
-    "as_of": "2026-11-29T21:43:58",
+    "as_of": "2026-12-01T11:12:11",
     "market": {
-      "exp_move_bp": 24.65913391113279,
+      "exp_move_bp": 27.125301014293335,
       "source": "futures",
       "p_cut": 0,
-      "p_hold": 0.013634643554688353,
-      "p_hike": 0.9863653564453116,
+      "p_hold": 0,
+      "p_hike": 1,
       "call": "hike",
       "options_implied": {
-        "p_cut": 0.014875,
-        "p_hike": 0.97235,
+        "p_cut": 0.0146875,
+        "p_hike": 0.9720125,
         "note": "nearest SOFR-option window, not this meeting"
       }
     },
     "model_call": "hike",
     "handoff": {
-      "horizon_days": 9,
-      "days_to_meeting": 10,
+      "horizon_days": 7,
+      "days_to_meeting": 8,
       "handoff_days": 28,
       "handoff_date": "2026-11-10",
       "headline_source": "market",
-      "reason": "14 days out, the futures strip called direction on 88.5% of 165 meetings against the model's 86.1% (4 more right)",
+      "reason": "7 days out, the futures strip called direction on 95.7% of 187 meetings against the model's 84.5% (21 more right)",
       "measured": [
         {
           "horizon_days": 1,
           "n_scored": 234,
           "model_direction_all": 0.8418803418803419,
-          "n": 197,
+          "n": 196,
           "n_moves": 65,
-          "n_holds": 132,
-          "model_direction": 0.8426395939086294,
-          "market_direction": 0.9086294416243654,
+          "n_holds": 131,
+          "model_direction": 0.8469387755102041,
+          "market_direction": 0.9081632653061225,
           "model_move_direction": 0.6461538461538462,
           "market_move_direction": 0.8307692307692308,
-          "model_false_alarm": 0.06060606060606061,
-          "market_false_alarm": 0.05303030303030303
+          "model_false_alarm": 0.05343511450381679,
+          "market_false_alarm": 0.05343511450381679
         },
         {
           "horizon_days": 7,
           "n_scored": 233,
           "model_direction_all": 0.8369098712446352,
-          "n": 188,
+          "n": 187,
           "n_moves": 61,
-          "n_holds": 127,
-          "model_direction": 0.8404255319148937,
-          "market_direction": 0.9574468085106383,
+          "n_holds": 126,
+          "model_direction": 0.8449197860962567,
+          "market_direction": 0.9572192513368984,
           "model_move_direction": 0.639344262295082,
           "market_move_direction": 0.9508196721311475,
-          "model_false_alarm": 0.06299212598425197,
-          "market_false_alarm": 0.03937007874015748
+          "model_false_alarm": 0.05555555555555555,
+          "market_false_alarm": 0.03968253968253968
         },
         {
           "horizon_days": 14,
           "n_scored": 225,
           "model_direction_all": 0.84,
-          "n": 165,
+          "n": 164,
           "n_moves": 50,
-          "n_holds": 115,
-          "model_direction": 0.8606060606060606,
-          "market_direction": 0.8848484848484849,
+          "n_holds": 114,
+          "model_direction": 0.8658536585365854,
+          "market_direction": 0.8841463414634146,
           "model_move_direction": 0.62,
           "market_move_direction": 0.86,
-          "model_false_alarm": 0.034782608695652174,
-          "market_false_alarm": 0.10434782608695652
+          "model_false_alarm": 0.02631578947368421,
+          "market_false_alarm": 0.10526315789473684
         },
         {
           "horizon_days": 21,
           "n_scored": 219,
           "model_direction_all": 0.8082191780821918,
-          "n": 132,
+          "n": 131,
           "n_moves": 37,
-          "n_holds": 95,
-          "model_direction": 0.8484848484848485,
-          "market_direction": 0.8787878787878788,
+          "n_holds": 94,
+          "model_direction": 0.8549618320610687,
+          "market_direction": 0.8778625954198473,
           "model_move_direction": 0.5945945945945946,
           "market_move_direction": 0.8378378378378378,
-          "model_false_alarm": 0.05263157894736842,
-          "market_false_alarm": 0.10526315789473684
+          "model_false_alarm": 0.0425531914893617,
+          "market_false_alarm": 0.10638297872340426
         },
         {
           "horizon_days": 28,
           "n_scored": 216,
           "model_direction_all": 0.8240740740740741,
-          "n": 130,
+          "n": 129,
           "n_moves": 35,
-          "n_holds": 95,
-          "model_direction": 0.8538461538461538,
-          "market_direction": 0.8692307692307693,
+          "n_holds": 94,
+          "model_direction": 0.8604651162790697,
+          "market_direction": 0.8682170542635659,
           "model_move_direction": 0.5714285714285714,
           "market_move_direction": 0.9428571428571428,
-          "model_false_alarm": 0.042105263157894736,
-          "market_false_alarm": 0.15789473684210525
+          "model_false_alarm": 0.031914893617021274,
+          "market_false_alarm": 0.1595744680851064
         },
         {
           "horizon_days": 42,
@@ -313,18 +313,18 @@
         }
       ],
       "at_horizon": {
-        "horizon_days": 14,
-        "n_scored": 225,
-        "model_direction_all": 0.84,
-        "n": 165,
-        "n_moves": 50,
-        "n_holds": 115,
-        "model_direction": 0.8606060606060606,
-        "market_direction": 0.8848484848484849,
-        "model_move_direction": 0.62,
-        "market_move_direction": 0.86,
-        "model_false_alarm": 0.034782608695652174,
-        "market_false_alarm": 0.10434782608695652
+        "horizon_days": 7,
+        "n_scored": 233,
+        "model_direction_all": 0.8369098712446352,
+        "n": 187,
+        "n_moves": 61,
+        "n_holds": 126,
+        "model_direction": 0.8449197860962567,
+        "market_direction": 0.9572192513368984,
+        "model_move_direction": 0.639344262295082,
+        "market_move_direction": 0.9508196721311475,
+        "model_false_alarm": 0.05555555555555555,
+        "market_false_alarm": 0.03968253968253968
       }
     }
   },
@@ -333,77 +333,77 @@
       "meeting": "2026-12-09",
       "start": "2026-12-08",
       "sep": true,
-      "days_away": 10,
+      "days_away": 8,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 0.0000029898051459167006,
-        "cut25": 0.00008626763215044182,
-        "hold": 0.30192762126343753,
-        "hike25": 0.6842465875287528,
-        "hike50+": 0.013736533770513315
+        "cut50+": 0.000007910268298376326,
+        "cut25": 0.00021838264659537155,
+        "hold": 0.47621677998449263,
+        "hike25": 0.5160729577208382,
+        "hike50+": 0.007483969379775468
       },
-      "p_cut": 0.00008925743729635852,
-      "p_hold": 0.30192762126343753,
-      "p_hike": 0.6979831212992661,
-      "expected_bp": 17.96235449525052,
-      "implied_target_upper": 4.18,
-      "latent": 4.50481274475946,
+      "p_cut": 0.00022629291489374787,
+      "p_hold": 0.47621677998449263,
+      "p_hike": 0.5235569271006136,
+      "expected_bp": 13.363618071323387,
+      "implied_target_upper": 4.134,
+      "latent": 3.6966285569279633,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
-          "value": 24.65913391113279,
-          "z": 1.0059735462071575,
-          "contribution": 1.5859843823745758,
-          "beta": 1.5765666884126774
+          "value": 27.125301014293335,
+          "z": 1.1070923476358656,
+          "contribution": 1.5528057487746314,
+          "beta": 1.4025982133202908
         },
         {
           "feature": "mkt_3m",
-          "value": 0.46249999999999947,
-          "z": 1.7943842367838063,
-          "contribution": 1.3550908694552075,
-          "beta": 0.7551843365967295
+          "value": 0.4637500000000001,
+          "z": 1.79855370249806,
+          "contribution": 1.4491594681766338,
+          "beta": 0.8057360011902102
         },
         {
           "feature": "mkt_1y",
-          "value": 0.7062499999999998,
-          "z": 1.1995790253990393,
-          "contribution": 0.871726427492791,
-          "beta": 0.7266936225421344
+          "value": 0.7050000000000001,
+          "z": 1.196986365364929,
+          "contribution": 0.91629993961134,
+          "beta": 0.7655057451986804
         },
         {
           "feature": "mortgage_chg_6m",
           "value": 0.7540000000000004,
           "z": 1.3434959231063588,
-          "contribution": 0.5580445553203465,
-          "beta": 0.4153675092888008
-        },
-        {
-          "feature": "breakeven_5y",
-          "value": 2.2785714285714285,
-          "z": 0.6545528950639504,
-          "contribution": 0.5458252899875473,
-          "beta": 0.8338902693787944
+          "contribution": 0.5610125019972769,
+          "beta": 0.4175766314944478
         },
         {
           "feature": "ff_p_cut",
-          "value": 0.014875,
-          "z": -1.4741658354347933,
-          "contribution": 0.5388949216934352,
-          "beta": -0.3655592259296204
+          "value": 0.0146875,
+          "z": -1.4756026744999393,
+          "contribution": 0.5245009564686164,
+          "beta": -0.355448635010344
+        },
+        {
+          "feature": "breakeven_5y",
+          "value": 2.2421052631578946,
+          "z": 0.5728731055164475,
+          "contribution": 0.4885402948286852,
+          "beta": 0.8527897192664754
         },
         {
           "feature": "last_dir",
           "value": 1,
           "z": 1.2818116086944502,
-          "contribution": 0.5329656275490718,
-          "beta": 0.4157909196125222
+          "contribution": 0.4182185406937929,
+          "beta": 0.3262714566298526
         },
         {
           "feature": "mkt_2y",
-          "value": 0.8312499999999998,
-          "z": 0.6819271953731676,
-          "contribution": 0.40052596803064505,
-          "beta": 0.5873441780122396
+          "value": 0.8137499999999989,
+          "z": 0.6563278432405558,
+          "contribution": 0.37528628419364024,
+          "beta": 0.5717969884390401
         }
       ],
       "drivers_easing": [
@@ -411,63 +411,63 @@
           "feature": "sentiment",
           "value": 48,
           "z": -2.388536851668699,
-          "contribution": -0.767306523967003,
-          "beta": 0.32124541994440703
+          "contribution": -0.9164776183958528,
+          "beta": 0.38369833722916014
         },
         {
           "feature": "ff_p_hike",
-          "value": 0.97235,
+          "value": 0.9720125,
           "z": 5,
-          "contribution": -0.5621039886059688,
-          "beta": -0.11242079772119375
+          "contribution": -0.9094637740078924,
+          "beta": -0.18189275480157846
         },
         {
           "feature": "vacancy_ratio",
           "value": 1.0643746462931523,
           "z": 1.0322524651179195,
-          "contribution": -0.4300802728233622,
-          "beta": -0.41664252434043053
+          "contribution": -0.43219698685410324,
+          "beta": -0.4186931021809003
         },
         {
           "feature": "vix",
-          "value": 27.25888888888889,
-          "z": 1.0388325731204482,
-          "contribution": -0.2444334151379566,
-          "beta": -0.2352962560691824
-        },
-        {
-          "feature": "months_supply",
-          "value": 8,
-          "z": 1.0297548876688412,
-          "contribution": -0.15299122791729478,
-          "beta": -0.14857052852998473
+          "value": 27.358888888888888,
+          "z": 1.0521143842983134,
+          "contribution": -0.26847856099614725,
+          "beta": -0.25518001179615435
         },
         {
           "feature": "months_since_move",
           "value": 2.6609724047306176,
           "z": -0.5014753227971099,
-          "contribution": -0.14955916896564667,
-          "beta": 0.2982383422806156
+          "contribution": -0.14526117431820607,
+          "beta": 0.2896676420845074
         },
         {
-          "feature": "level",
-          "value": 4,
-          "z": 0.45962027496385277,
-          "contribution": -0.1092334842305209,
-          "beta": -0.23766028215163412
+          "feature": "months_supply",
+          "value": 8,
+          "z": 1.0297548876688412,
+          "contribution": -0.10893152365413518,
+          "beta": -0.10578393456401487
         },
         {
           "feature": "hpi_yoy",
           "value": 2.072123014063454,
           "z": -0.3738549425250116,
-          "contribution": -0.1059865893093256,
-          "beta": 0.2834965577651415
+          "contribution": -0.1009629405985467,
+          "beta": 0.2700591301980502
+        },
+        {
+          "feature": "level",
+          "value": 4,
+          "z": 0.45962027496385277,
+          "contribution": -0.10045617527176424,
+          "beta": -0.2185634114588716
         }
       ],
       "features": {
         "level": 4,
         "real_rate": 0.7819019321165097,
-        "taylor_gap": 0.33753830417729347,
+        "taylor_gap": 0.3379180493977234,
         "chg_12m": 0,
         "months_since_move": 2.6609724047306176,
         "last_dir": 1,
@@ -479,8 +479,8 @@
         "core_pce_accel": -1.2008416064364758,
         "core_cpi_yoy": 2.831107695845003,
         "cpi_yoy": 4.041089133330056,
-        "breakeven_5y": 2.2785714285714285,
-        "real_10y": 2.7363636363636363,
+        "breakeven_5y": 2.2421052631578946,
+        "real_10y": 2.747142857142857,
         "unrate": 4.1,
         "unrate_gap": -0.7000000000000002,
         "unrate_chg_6m": -0.20000000000000018,
@@ -502,124 +502,124 @@
         "newsales_yoy": -4.884667571234735,
         "months_supply": 8,
         "hpi_yoy": 2.072123014063454,
-        "mortgage_spread": 2.228545454545455,
+        "mortgage_spread": 2.232095238095239,
         "mortgage_chg_6m": 0.7540000000000004,
-        "mkt_3m": 0.46249999999999947,
-        "mkt_1y": 0.7062499999999998,
-        "mkt_2y": 0.8312499999999998,
-        "slope_10y2y": 0.275,
-        "slope_10y3m": 0.625,
-        "d_2y_intermeeting": -0.0600000000000005,
-        "credit_spread": 1.56,
-        "credit_chg": -0.015000000000000124,
-        "vix": 27.25888888888889,
+        "mkt_3m": 0.4637500000000001,
+        "mkt_1y": 0.7050000000000001,
+        "mkt_2y": 0.8137499999999989,
+        "slope_10y2y": 0.25666666666666665,
+        "slope_10y3m": 0.5683333333333332,
+        "d_2y_intermeeting": -0.04500000000000082,
+        "credit_spread": 1.57625,
+        "credit_chg": 0.0012499999999997513,
+        "vix": 27.358888888888888,
         "nfci": -0.444,
-        "equity_3m": -8.674442431346396,
-        "equity_drawdown": -12.573926925071078,
+        "equity_3m": -7.35085674837187,
+        "equity_drawdown": -11.306856657762044,
         "oil_yoy": 48.8840679875083,
-        "ff_exp_move_bp": 24.65913391113279,
-        "ff_p_cut": 0.014875,
-        "ff_p_hike": 0.97235,
+        "ff_exp_move_bp": 27.125301014293335,
+        "ff_p_cut": 0.0146875,
+        "ff_p_hike": 0.9720125,
         "is_sep": 1,
         "days_since_prev": 42
       },
       "model": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-29T21:43:58",
+      "as_of": "2026-12-01T11:12:11",
       "market": {
-        "exp_move_bp": 24.65913391113279,
+        "exp_move_bp": 27.125301014293335,
         "source": "futures",
         "p_cut": 0,
-        "p_hold": 0.013634643554688353,
-        "p_hike": 0.9863653564453116,
+        "p_hold": 0,
+        "p_hike": 1,
         "call": "hike",
         "options_implied": {
-          "p_cut": 0.014875,
-          "p_hike": 0.97235,
+          "p_cut": 0.0146875,
+          "p_hike": 0.9720125,
           "note": "nearest SOFR-option window, not this meeting"
         }
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 9,
-        "days_to_meeting": 10,
+        "horizon_days": 7,
+        "days_to_meeting": 8,
         "handoff_days": 28,
         "handoff_date": "2026-11-10",
         "headline_source": "market",
-        "reason": "14 days out, the futures strip called direction on 88.5% of 165 meetings against the model's 86.1% (4 more right)",
+        "reason": "7 days out, the futures strip called direction on 95.7% of 187 meetings against the model's 84.5% (21 more right)",
         "measured": [
           {
             "horizon_days": 1,
             "n_scored": 234,
             "model_direction_all": 0.8418803418803419,
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "model_direction": 0.8426395939086294,
-            "market_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "model_direction": 0.8469387755102041,
+            "market_direction": 0.9081632653061225,
             "model_move_direction": 0.6461538461538462,
             "market_move_direction": 0.8307692307692308,
-            "model_false_alarm": 0.06060606060606061,
-            "market_false_alarm": 0.05303030303030303
+            "model_false_alarm": 0.05343511450381679,
+            "market_false_alarm": 0.05343511450381679
           },
           {
             "horizon_days": 7,
             "n_scored": 233,
             "model_direction_all": 0.8369098712446352,
-            "n": 188,
+            "n": 187,
             "n_moves": 61,
-            "n_holds": 127,
-            "model_direction": 0.8404255319148937,
-            "market_direction": 0.9574468085106383,
+            "n_holds": 126,
+            "model_direction": 0.8449197860962567,
+            "market_direction": 0.9572192513368984,
             "model_move_direction": 0.639344262295082,
             "market_move_direction": 0.9508196721311475,
-            "model_false_alarm": 0.06299212598425197,
-            "market_false_alarm": 0.03937007874015748
+            "model_false_alarm": 0.05555555555555555,
+            "market_false_alarm": 0.03968253968253968
           },
           {
             "horizon_days": 14,
             "n_scored": 225,
             "model_direction_all": 0.84,
-            "n": 165,
+            "n": 164,
             "n_moves": 50,
-            "n_holds": 115,
-            "model_direction": 0.8606060606060606,
-            "market_direction": 0.8848484848484849,
+            "n_holds": 114,
+            "model_direction": 0.8658536585365854,
+            "market_direction": 0.8841463414634146,
             "model_move_direction": 0.62,
             "market_move_direction": 0.86,
-            "model_false_alarm": 0.034782608695652174,
-            "market_false_alarm": 0.10434782608695652
+            "model_false_alarm": 0.02631578947368421,
+            "market_false_alarm": 0.10526315789473684
           },
           {
             "horizon_days": 21,
             "n_scored": 219,
             "model_direction_all": 0.8082191780821918,
-            "n": 132,
+            "n": 131,
             "n_moves": 37,
-            "n_holds": 95,
-            "model_direction": 0.8484848484848485,
-            "market_direction": 0.8787878787878788,
+            "n_holds": 94,
+            "model_direction": 0.8549618320610687,
+            "market_direction": 0.8778625954198473,
             "model_move_direction": 0.5945945945945946,
             "market_move_direction": 0.8378378378378378,
-            "model_false_alarm": 0.05263157894736842,
-            "market_false_alarm": 0.10526315789473684
+            "model_false_alarm": 0.0425531914893617,
+            "market_false_alarm": 0.10638297872340426
           },
           {
             "horizon_days": 28,
             "n_scored": 216,
             "model_direction_all": 0.8240740740740741,
-            "n": 130,
+            "n": 129,
             "n_moves": 35,
-            "n_holds": 95,
-            "model_direction": 0.8538461538461538,
-            "market_direction": 0.8692307692307693,
+            "n_holds": 94,
+            "model_direction": 0.8604651162790697,
+            "market_direction": 0.8682170542635659,
             "model_move_direction": 0.5714285714285714,
             "market_move_direction": 0.9428571428571428,
-            "model_false_alarm": 0.042105263157894736,
-            "market_false_alarm": 0.15789473684210525
+            "model_false_alarm": 0.031914893617021274,
+            "market_false_alarm": 0.1595744680851064
           },
           {
             "horizon_days": 42,
@@ -637,18 +637,18 @@
           }
         ],
         "at_horizon": {
-          "horizon_days": 14,
-          "n_scored": 225,
-          "model_direction_all": 0.84,
-          "n": 165,
-          "n_moves": 50,
-          "n_holds": 115,
-          "model_direction": 0.8606060606060606,
-          "market_direction": 0.8848484848484849,
-          "model_move_direction": 0.62,
-          "market_move_direction": 0.86,
-          "model_false_alarm": 0.034782608695652174,
-          "market_false_alarm": 0.10434782608695652
+          "horizon_days": 7,
+          "n_scored": 233,
+          "model_direction_all": 0.8369098712446352,
+          "n": 187,
+          "n_moves": 61,
+          "n_holds": 126,
+          "model_direction": 0.8449197860962567,
+          "market_direction": 0.9572192513368984,
+          "model_move_direction": 0.639344262295082,
+          "market_move_direction": 0.9508196721311475,
+          "model_false_alarm": 0.05555555555555555,
+          "market_false_alarm": 0.03968253968253968
         }
       },
       "conditional_on_today": true
@@ -657,77 +657,77 @@
       "meeting": "2027-01-27",
       "start": "2027-01-26",
       "sep": false,
-      "days_away": 59,
+      "days_away": 57,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 6.46094754231768e-7,
-        "cut25": 0.00001864367810352882,
-        "hold": 0.0854908291886517,
-        "hike25": 0.8539410043871147,
-        "hike50+": 0.06054887665137576
+        "cut50+": 0.0000019324835684806732,
+        "cut25": 0.000053360144345386654,
+        "hold": 0.1818251085365715,
+        "hike25": 0.7881783099049756,
+        "hike50+": 0.029941288930539045
       },
-      "p_cut": 0.00001928977285776059,
-      "p_hold": 0.0854908291886517,
-      "p_hike": 0.9144898810384905,
-      "expected_bp": 25.132323427514123,
-      "implied_target_upper": 4.251,
-      "latent": 6.036832412741816,
+      "p_cut": 0.00005529262791386733,
+      "p_hold": 0.1818251085365715,
+      "p_hike": 0.8181195988355147,
+      "expected_bp": 21.574333521951413,
+      "implied_target_upper": 4.216,
+      "latent": 5.105990236114333,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
-          "value": 41.00009155273439,
-          "z": 1.7386602270314546,
-          "contribution": 2.7411137964058145,
-          "beta": 1.5765666884126774
+          "value": 43.500244140625014,
+          "z": 1.8384085317086065,
+          "contribution": 2.578548521927271,
+          "beta": 1.4025982133202908
         },
         {
           "feature": "mkt_3m",
-          "value": 0.46249999999999947,
-          "z": 1.7943842367838063,
-          "contribution": 1.3550908694552075,
-          "beta": 0.7551843365967295
+          "value": 0.4637500000000001,
+          "z": 1.79855370249806,
+          "contribution": 1.4491594681766338,
+          "beta": 0.8057360011902102
         },
         {
           "feature": "mkt_1y",
-          "value": 0.7062499999999998,
-          "z": 1.1995790253990393,
-          "contribution": 0.871726427492791,
-          "beta": 0.7266936225421344
-        },
-        {
-          "feature": "breakeven_5y",
-          "value": 2.2785714285714285,
-          "z": 0.6545528950639504,
-          "contribution": 0.5458252899875473,
-          "beta": 0.8338902693787944
+          "value": 0.7050000000000001,
+          "z": 1.196986365364929,
+          "contribution": 0.91629993961134,
+          "beta": 0.7655057451986804
         },
         {
           "feature": "ff_p_cut",
-          "value": 0.014875,
-          "z": -1.4741658354347933,
-          "contribution": 0.5388949216934352,
-          "beta": -0.3655592259296204
-        },
-        {
-          "feature": "last_dir",
-          "value": 1,
-          "z": 1.2818116086944502,
-          "contribution": 0.5329656275490718,
-          "beta": 0.4157909196125222
+          "value": 0.0146875,
+          "z": -1.4756026744999393,
+          "contribution": 0.5245009564686164,
+          "beta": -0.355448635010344
         },
         {
           "feature": "mortgage_chg_6m",
           "value": 0.6960000000000006,
           "z": 1.2457283342942458,
-          "contribution": 0.5174350754662874,
-          "beta": 0.4153675092888008
+          "contribution": 0.5201870415917805,
+          "beta": 0.4175766314944478
         },
         {
           "feature": "days_since_prev",
           "value": 91,
           "z": 4.369986472175016,
-          "contribution": 0.4722285865522943,
-          "beta": 0.10806179597102006
+          "contribution": 0.5092245027502459,
+          "beta": 0.11652770689168661
+        },
+        {
+          "feature": "breakeven_5y",
+          "value": 2.2421052631578946,
+          "z": 0.5728731055164475,
+          "contribution": 0.4885402948286852,
+          "beta": 0.8527897192664754
+        },
+        {
+          "feature": "last_dir",
+          "value": 1,
+          "z": 1.2818116086944502,
+          "contribution": 0.4182185406937929,
+          "beta": 0.3262714566298526
         }
       ],
       "drivers_easing": [
@@ -735,63 +735,63 @@
           "feature": "sentiment",
           "value": 48,
           "z": -2.388536851668699,
-          "contribution": -0.767306523967003,
-          "beta": 0.32124541994440703
+          "contribution": -0.9164776183958528,
+          "beta": 0.38369833722916014
         },
         {
           "feature": "ff_p_hike",
-          "value": 0.97235,
+          "value": 0.9720125,
           "z": 5,
-          "contribution": -0.5621039886059688,
-          "beta": -0.11242079772119375
+          "contribution": -0.9094637740078924,
+          "beta": -0.18189275480157846
         },
         {
           "feature": "vacancy_ratio",
           "value": 1.0643746462931523,
           "z": 1.0322524651179195,
-          "contribution": -0.4300802728233622,
-          "beta": -0.41664252434043053
+          "contribution": -0.43219698685410324,
+          "beta": -0.4186931021809003
         },
         {
           "feature": "vix",
-          "value": 27.25888888888889,
-          "z": 1.0388325731204482,
-          "contribution": -0.2444334151379566,
-          "beta": -0.2352962560691824
-        },
-        {
-          "feature": "months_supply",
-          "value": 8,
-          "z": 1.0297548876688412,
-          "contribution": -0.15299122791729478,
-          "beta": -0.14857052852998473
+          "value": 27.358888888888888,
+          "z": 1.0521143842983134,
+          "contribution": -0.26847856099614725,
+          "beta": -0.25518001179615435
         },
         {
           "feature": "credit_chg",
-          "value": 0.10714285714285743,
-          "z": 0.27643096770016545,
-          "contribution": -0.13591430729174087,
-          "beta": -0.49167540244319563
+          "value": 0.1233928571428573,
+          "z": 0.3185159391044718,
+          "contribution": -0.14754059537843886,
+          "beta": -0.4632125971254651
         },
         {
           "feature": "months_since_move",
           "value": 4.270696452036794,
           "z": -0.4155980537955864,
-          "contribution": -0.12394727461904578,
-          "beta": 0.2982383422806156
+          "contribution": -0.12038530829787777,
+          "beta": 0.2896676420845074
         },
         {
-          "feature": "level",
-          "value": 4,
-          "z": 0.45962027496385277,
-          "contribution": -0.1092334842305209,
-          "beta": -0.23766028215163412
+          "feature": "months_supply",
+          "value": 8,
+          "z": 1.0297548876688412,
+          "contribution": -0.10893152365413518,
+          "beta": -0.10578393456401487
+        },
+        {
+          "feature": "hpi_yoy",
+          "value": 2.072123014063454,
+          "z": -0.3738549425250116,
+          "contribution": -0.1009629405985467,
+          "beta": 0.2700591301980502
         }
       ],
       "features": {
         "level": 4,
         "real_rate": 0.7819019321165097,
-        "taylor_gap": 0.17293020746707377,
+        "taylor_gap": 0.17330801828939446,
         "chg_12m": 0.25,
         "months_since_move": 4.270696452036794,
         "last_dir": 1,
@@ -803,8 +803,8 @@
         "core_pce_accel": -1.2008416064364758,
         "core_cpi_yoy": 2.831107695845003,
         "cpi_yoy": 4.041089133330056,
-        "breakeven_5y": 2.2785714285714285,
-        "real_10y": 2.7363636363636363,
+        "breakeven_5y": 2.2421052631578946,
+        "real_10y": 2.747142857142857,
         "unrate": 4.1,
         "unrate_gap": -0.5800000000000001,
         "unrate_chg_6m": -0.20000000000000018,
@@ -826,50 +826,50 @@
         "newsales_yoy": -4.884667571234735,
         "months_supply": 8,
         "hpi_yoy": 2.072123014063454,
-        "mortgage_spread": 2.228545454545455,
+        "mortgage_spread": 2.232095238095239,
         "mortgage_chg_6m": 0.6960000000000006,
-        "mkt_3m": 0.46249999999999947,
-        "mkt_1y": 0.7062499999999998,
-        "mkt_2y": 0.8312499999999998,
-        "slope_10y2y": 0.275,
-        "slope_10y3m": 0.625,
-        "d_2y_intermeeting": -0.0600000000000005,
-        "credit_spread": 1.56,
-        "credit_chg": 0.10714285714285743,
-        "vix": 27.25888888888889,
+        "mkt_3m": 0.4637500000000001,
+        "mkt_1y": 0.7050000000000001,
+        "mkt_2y": 0.8137499999999989,
+        "slope_10y2y": 0.25666666666666665,
+        "slope_10y3m": 0.5683333333333332,
+        "d_2y_intermeeting": -0.04500000000000082,
+        "credit_spread": 1.57625,
+        "credit_chg": 0.1233928571428573,
+        "vix": 27.358888888888888,
         "nfci": -0.444,
-        "equity_3m": -8.868973680225068,
-        "equity_drawdown": -12.573926925071078,
+        "equity_3m": -7.548207347964208,
+        "equity_drawdown": -11.306856657762044,
         "oil_yoy": 47.33849598994826,
-        "ff_exp_move_bp": 41.00009155273439,
-        "ff_p_cut": 0.014875,
-        "ff_p_hike": 0.97235,
+        "ff_exp_move_bp": 43.500244140625014,
+        "ff_p_cut": 0.0146875,
+        "ff_p_hike": 0.9720125,
         "is_sep": 0,
         "days_since_prev": 91
       },
       "model": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-29T21:43:58",
+      "as_of": "2026-12-01T11:12:11",
       "market": {
-        "exp_move_bp": 41.00009155273439,
+        "exp_move_bp": 43.500244140625014,
         "source": "futures",
         "p_cut": 0,
         "p_hold": 0,
         "p_hike": 1,
         "call": "hike",
         "options_implied": {
-          "p_cut": 0.014875,
-          "p_hike": 0.97235,
+          "p_cut": 0.0146875,
+          "p_hike": 0.9720125,
           "note": "nearest SOFR-option window, not this meeting"
         }
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 58,
-        "days_to_meeting": 59,
+        "horizon_days": 56,
+        "days_to_meeting": 57,
         "handoff_days": 28,
         "handoff_date": "2026-12-29",
         "headline_source": "model",
@@ -879,71 +879,71 @@
             "horizon_days": 1,
             "n_scored": 234,
             "model_direction_all": 0.8418803418803419,
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "model_direction": 0.8426395939086294,
-            "market_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "model_direction": 0.8469387755102041,
+            "market_direction": 0.9081632653061225,
             "model_move_direction": 0.6461538461538462,
             "market_move_direction": 0.8307692307692308,
-            "model_false_alarm": 0.06060606060606061,
-            "market_false_alarm": 0.05303030303030303
+            "model_false_alarm": 0.05343511450381679,
+            "market_false_alarm": 0.05343511450381679
           },
           {
             "horizon_days": 7,
             "n_scored": 233,
             "model_direction_all": 0.8369098712446352,
-            "n": 188,
+            "n": 187,
             "n_moves": 61,
-            "n_holds": 127,
-            "model_direction": 0.8404255319148937,
-            "market_direction": 0.9574468085106383,
+            "n_holds": 126,
+            "model_direction": 0.8449197860962567,
+            "market_direction": 0.9572192513368984,
             "model_move_direction": 0.639344262295082,
             "market_move_direction": 0.9508196721311475,
-            "model_false_alarm": 0.06299212598425197,
-            "market_false_alarm": 0.03937007874015748
+            "model_false_alarm": 0.05555555555555555,
+            "market_false_alarm": 0.03968253968253968
           },
           {
             "horizon_days": 14,
             "n_scored": 225,
             "model_direction_all": 0.84,
-            "n": 165,
+            "n": 164,
             "n_moves": 50,
-            "n_holds": 115,
-            "model_direction": 0.8606060606060606,
-            "market_direction": 0.8848484848484849,
+            "n_holds": 114,
+            "model_direction": 0.8658536585365854,
+            "market_direction": 0.8841463414634146,
             "model_move_direction": 0.62,
             "market_move_direction": 0.86,
-            "model_false_alarm": 0.034782608695652174,
-            "market_false_alarm": 0.10434782608695652
+            "model_false_alarm": 0.02631578947368421,
+            "market_false_alarm": 0.10526315789473684
           },
           {
             "horizon_days": 21,
             "n_scored": 219,
             "model_direction_all": 0.8082191780821918,
-            "n": 132,
+            "n": 131,
             "n_moves": 37,
-            "n_holds": 95,
-            "model_direction": 0.8484848484848485,
-            "market_direction": 0.8787878787878788,
+            "n_holds": 94,
+            "model_direction": 0.8549618320610687,
+            "market_direction": 0.8778625954198473,
             "model_move_direction": 0.5945945945945946,
             "market_move_direction": 0.8378378378378378,
-            "model_false_alarm": 0.05263157894736842,
-            "market_false_alarm": 0.10526315789473684
+            "model_false_alarm": 0.0425531914893617,
+            "market_false_alarm": 0.10638297872340426
           },
           {
             "horizon_days": 28,
             "n_scored": 216,
             "model_direction_all": 0.8240740740740741,
-            "n": 130,
+            "n": 129,
             "n_moves": 35,
-            "n_holds": 95,
-            "model_direction": 0.8538461538461538,
-            "market_direction": 0.8692307692307693,
+            "n_holds": 94,
+            "model_direction": 0.8604651162790697,
+            "market_direction": 0.8682170542635659,
             "model_move_direction": 0.5714285714285714,
             "market_move_direction": 0.9428571428571428,
-            "model_false_alarm": 0.042105263157894736,
-            "market_false_alarm": 0.15789473684210525
+            "model_false_alarm": 0.031914893617021274,
+            "market_false_alarm": 0.1595744680851064
           },
           {
             "horizon_days": 42,
@@ -968,77 +968,77 @@
       "meeting": "2027-03-17",
       "start": "2027-03-16",
       "sep": false,
-      "days_away": 108,
+      "days_away": 106,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 5.151723101315799e-9,
-        "cut25": 1.4866071042780944e-7,
-        "hold": 0.0007448713559639269,
-        "hike25": 0.1093500131535553,
-        "hike50+": 0.8899049616780472
+        "cut50+": 1.9362232103494164e-8,
+        "cut25": 5.346633080015212e-7,
+        "hold": 0.0022219450785404765,
+        "hike25": 0.24284019169724452,
+        "hike50+": 0.7549373091986749
       },
-      "p_cut": 1.5381243352912524e-7,
-      "p_hold": 0.0007448713559639269,
-      "p_hike": 0.9992549748316025,
-      "expected_bp": 58.35280639521638,
-      "implied_target_upper": 4.584,
-      "latent": 10.868447983593713,
+      "p_cut": 5.540255401050154e-7,
+      "p_hold": 0.0022219450785404765,
+      "p_hike": 0.9977775008959193,
+      "expected_bp": 53.25457204062609,
+      "implied_target_upper": 4.533,
+      "latent": 9.709229057131783,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
-          "value": 107.39238412039623,
-          "z": 4.71552055190456,
-          "contribution": 7.434332620658093,
-          "beta": 1.5765666884126774
+          "value": 114.0349709647043,
+          "z": 4.988537779037146,
+          "contribution": 6.996914175958272,
+          "beta": 1.4025982133202908
         },
         {
           "feature": "mkt_3m",
-          "value": 0.46249999999999947,
-          "z": 1.7943842367838063,
-          "contribution": 1.3550908694552075,
-          "beta": 0.7551843365967295
+          "value": 0.4637500000000001,
+          "z": 1.79855370249806,
+          "contribution": 1.4491594681766338,
+          "beta": 0.8057360011902102
         },
         {
           "feature": "mkt_1y",
-          "value": 0.7062499999999998,
-          "z": 1.1995790253990393,
-          "contribution": 0.871726427492791,
-          "beta": 0.7266936225421344
-        },
-        {
-          "feature": "breakeven_5y",
-          "value": 2.2785714285714285,
-          "z": 0.6545528950639504,
-          "contribution": 0.5458252899875473,
-          "beta": 0.8338902693787944
+          "value": 0.7050000000000001,
+          "z": 1.196986365364929,
+          "contribution": 0.91629993961134,
+          "beta": 0.7655057451986804
         },
         {
           "feature": "days_since_prev",
           "value": 140,
           "z": 5,
-          "contribution": 0.5403089798551003,
-          "beta": 0.10806179597102006
+          "contribution": 0.582638534458433,
+          "beta": 0.11652770689168661
         },
         {
           "feature": "ff_p_cut",
-          "value": 0.014875,
-          "z": -1.4741658354347933,
-          "contribution": 0.5388949216934352,
-          "beta": -0.3655592259296204
+          "value": 0.0146875,
+          "z": -1.4756026744999393,
+          "contribution": 0.5245009564686164,
+          "beta": -0.355448635010344
+        },
+        {
+          "feature": "breakeven_5y",
+          "value": 2.2421052631578946,
+          "z": 0.5728731055164475,
+          "contribution": 0.4885402948286852,
+          "beta": 0.8527897192664754
         },
         {
           "feature": "last_dir",
           "value": 1,
           "z": 1.2818116086944502,
-          "contribution": 0.5329656275490718,
-          "beta": 0.4157909196125222
+          "contribution": 0.4182185406937929,
+          "beta": 0.3262714566298526
         },
         {
-          "feature": "mkt_2y",
-          "value": 0.8312499999999998,
-          "z": 0.6819271953731676,
-          "contribution": 0.40052596803064505,
-          "beta": 0.5873441780122396
+          "feature": "mortgage_chg_6m",
+          "value": 0.5140000000000002,
+          "z": 0.9389403831941658,
+          "contribution": 0.3920795623883258,
+          "beta": 0.4175766314944478
         }
       ],
       "drivers_easing": [
@@ -1046,63 +1046,63 @@
           "feature": "sentiment",
           "value": 48,
           "z": -2.388536851668699,
-          "contribution": -0.767306523967003,
-          "beta": 0.32124541994440703
+          "contribution": -0.9164776183958528,
+          "beta": 0.38369833722916014
         },
         {
           "feature": "ff_p_hike",
-          "value": 0.97235,
+          "value": 0.9720125,
           "z": 5,
-          "contribution": -0.5621039886059688,
-          "beta": -0.11242079772119375
+          "contribution": -0.9094637740078924,
+          "beta": -0.18189275480157846
         },
         {
           "feature": "vacancy_ratio",
           "value": 1.0643746462931523,
           "z": 1.0322524651179195,
-          "contribution": -0.4300802728233622,
-          "beta": -0.41664252434043053
+          "contribution": -0.43219698685410324,
+          "beta": -0.4186931021809003
         },
         {
           "feature": "vix",
-          "value": 27.25888888888889,
-          "z": 1.0388325731204482,
-          "contribution": -0.2444334151379566,
-          "beta": -0.2352962560691824
+          "value": 27.358888888888888,
+          "z": 1.0521143842983134,
+          "contribution": -0.26847856099614725,
+          "beta": -0.25518001179615435
         },
         {
           "feature": "months_supply",
           "value": 8,
           "z": 1.0297548876688412,
-          "contribution": -0.15299122791729478,
-          "beta": -0.14857052852998473
-        },
-        {
-          "feature": "level",
-          "value": 4,
-          "z": 0.45962027496385277,
-          "contribution": -0.1092334842305209,
-          "beta": -0.23766028215163412
+          "contribution": -0.10893152365413518,
+          "beta": -0.10578393456401487
         },
         {
           "feature": "hpi_yoy",
           "value": 2.072123014063454,
           "z": -0.3738549425250116,
-          "contribution": -0.1059865893093256,
-          "beta": 0.2834965577651415
+          "contribution": -0.1009629405985467,
+          "beta": 0.2700591301980502
+        },
+        {
+          "feature": "level",
+          "value": 4,
+          "z": 0.45962027496385277,
+          "contribution": -0.10045617527176424,
+          "beta": -0.2185634114588716
         },
         {
           "feature": "months_since_move",
           "value": 5.88042049934297,
           "z": -0.32972078479406286,
-          "contribution": -0.0983353802724449,
-          "beta": 0.2982383422806156
+          "contribution": -0.0955094422775495,
+          "beta": 0.2896676420845074
         }
       ],
       "features": {
         "level": 4,
         "real_rate": 0.7819019321165097,
-        "taylor_gap": 0.2589808826766191,
+        "taylor_gap": 0.2593566653728594,
         "chg_12m": 0.25,
         "months_since_move": 5.88042049934297,
         "last_dir": 1,
@@ -1114,8 +1114,8 @@
         "core_pce_accel": -1.2008416064364758,
         "core_cpi_yoy": 2.831107695845003,
         "cpi_yoy": 4.041089133330056,
-        "breakeven_5y": 2.2785714285714285,
-        "real_10y": 2.7363636363636363,
+        "breakeven_5y": 2.2421052631578946,
+        "real_10y": 2.747142857142857,
         "unrate": 4.1,
         "unrate_gap": -0.5800000000000001,
         "unrate_chg_6m": -0.20000000000000018,
@@ -1137,50 +1137,50 @@
         "newsales_yoy": -4.884667571234735,
         "months_supply": 8,
         "hpi_yoy": 2.072123014063454,
-        "mortgage_spread": 2.228545454545455,
+        "mortgage_spread": 2.232095238095239,
         "mortgage_chg_6m": 0.5140000000000002,
-        "mkt_3m": 0.46249999999999947,
-        "mkt_1y": 0.7062499999999998,
-        "mkt_2y": 0.8312499999999998,
-        "slope_10y2y": 0.275,
-        "slope_10y3m": 0.625,
-        "d_2y_intermeeting": -0.0600000000000005,
-        "credit_spread": 1.56,
+        "mkt_3m": 0.4637500000000001,
+        "mkt_1y": 0.7050000000000001,
+        "mkt_2y": 0.8137499999999989,
+        "slope_10y2y": 0.25666666666666665,
+        "slope_10y3m": 0.5683333333333332,
+        "d_2y_intermeeting": -0.04500000000000082,
+        "credit_spread": 1.57625,
         "credit_chg": 0,
-        "vix": 27.25888888888889,
+        "vix": 27.358888888888888,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -12.573926925071078,
+        "equity_drawdown": -11.306856657762044,
         "oil_yoy": 7.563444031938138,
-        "ff_exp_move_bp": 107.39238412039623,
-        "ff_p_cut": 0.014875,
-        "ff_p_hike": 0.97235,
+        "ff_exp_move_bp": 114.0349709647043,
+        "ff_p_cut": 0.0146875,
+        "ff_p_hike": 0.9720125,
         "is_sep": 0,
         "days_since_prev": 140
       },
       "model": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-29T21:43:58",
+      "as_of": "2026-12-01T11:12:11",
       "market": {
-        "exp_move_bp": 107.39238412039623,
+        "exp_move_bp": 114.0349709647043,
         "source": "futures",
         "p_cut": 0,
         "p_hold": 0,
         "p_hike": 1,
         "call": "hike",
         "options_implied": {
-          "p_cut": 0.014875,
-          "p_hike": 0.97235,
+          "p_cut": 0.0146875,
+          "p_hike": 0.9720125,
           "note": "nearest SOFR-option window, not this meeting"
         }
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 107,
-        "days_to_meeting": 108,
+        "horizon_days": 105,
+        "days_to_meeting": 106,
         "handoff_days": 28,
         "handoff_date": "2027-02-16",
         "headline_source": "model",
@@ -1190,71 +1190,71 @@
             "horizon_days": 1,
             "n_scored": 234,
             "model_direction_all": 0.8418803418803419,
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "model_direction": 0.8426395939086294,
-            "market_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "model_direction": 0.8469387755102041,
+            "market_direction": 0.9081632653061225,
             "model_move_direction": 0.6461538461538462,
             "market_move_direction": 0.8307692307692308,
-            "model_false_alarm": 0.06060606060606061,
-            "market_false_alarm": 0.05303030303030303
+            "model_false_alarm": 0.05343511450381679,
+            "market_false_alarm": 0.05343511450381679
           },
           {
             "horizon_days": 7,
             "n_scored": 233,
             "model_direction_all": 0.8369098712446352,
-            "n": 188,
+            "n": 187,
             "n_moves": 61,
-            "n_holds": 127,
-            "model_direction": 0.8404255319148937,
-            "market_direction": 0.9574468085106383,
+            "n_holds": 126,
+            "model_direction": 0.8449197860962567,
+            "market_direction": 0.9572192513368984,
             "model_move_direction": 0.639344262295082,
             "market_move_direction": 0.9508196721311475,
-            "model_false_alarm": 0.06299212598425197,
-            "market_false_alarm": 0.03937007874015748
+            "model_false_alarm": 0.05555555555555555,
+            "market_false_alarm": 0.03968253968253968
           },
           {
             "horizon_days": 14,
             "n_scored": 225,
             "model_direction_all": 0.84,
-            "n": 165,
+            "n": 164,
             "n_moves": 50,
-            "n_holds": 115,
-            "model_direction": 0.8606060606060606,
-            "market_direction": 0.8848484848484849,
+            "n_holds": 114,
+            "model_direction": 0.8658536585365854,
+            "market_direction": 0.8841463414634146,
             "model_move_direction": 0.62,
             "market_move_direction": 0.86,
-            "model_false_alarm": 0.034782608695652174,
-            "market_false_alarm": 0.10434782608695652
+            "model_false_alarm": 0.02631578947368421,
+            "market_false_alarm": 0.10526315789473684
           },
           {
             "horizon_days": 21,
             "n_scored": 219,
             "model_direction_all": 0.8082191780821918,
-            "n": 132,
+            "n": 131,
             "n_moves": 37,
-            "n_holds": 95,
-            "model_direction": 0.8484848484848485,
-            "market_direction": 0.8787878787878788,
+            "n_holds": 94,
+            "model_direction": 0.8549618320610687,
+            "market_direction": 0.8778625954198473,
             "model_move_direction": 0.5945945945945946,
             "market_move_direction": 0.8378378378378378,
-            "model_false_alarm": 0.05263157894736842,
-            "market_false_alarm": 0.10526315789473684
+            "model_false_alarm": 0.0425531914893617,
+            "market_false_alarm": 0.10638297872340426
           },
           {
             "horizon_days": 28,
             "n_scored": 216,
             "model_direction_all": 0.8240740740740741,
-            "n": 130,
+            "n": 129,
             "n_moves": 35,
-            "n_holds": 95,
-            "model_direction": 0.8538461538461538,
-            "market_direction": 0.8692307692307693,
+            "n_holds": 94,
+            "model_direction": 0.8604651162790697,
+            "market_direction": 0.8682170542635659,
             "model_move_direction": 0.5714285714285714,
             "market_move_direction": 0.9428571428571428,
-            "model_false_alarm": 0.042105263157894736,
-            "market_false_alarm": 0.15789473684210525
+            "model_false_alarm": 0.031914893617021274,
+            "market_false_alarm": 0.1595744680851064
           },
           {
             "horizon_days": 42,
@@ -1279,77 +1279,77 @@
       "meeting": "2027-04-28",
       "start": "2027-04-27",
       "sep": false,
-      "days_away": 150,
+      "days_away": 148,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 1.7584340953900028e-7,
-        "cut25": 0.000005074199923286927,
-        "hold": 0.02481203550545988,
-        "hike25": 0.7837135611172127,
-        "hike50+": 0.1914691533339946
+        "cut50+": 5.048148072226252e-7,
+        "cut25": 0.000013939622467503286,
+        "hold": 0.05487243671266513,
+        "hike25": 0.8394424858781645,
+        "hike50+": 0.1056706329718956
       },
-      "p_cut": 0.000005250043332825927,
-      "p_hold": 0.02481203550545988,
-      "p_hike": 0.9751827144512073,
-      "expected_bp": 31.559523266093805,
-      "implied_target_upper": 4.316,
-      "latent": 7.338185173921794,
+      "p_cut": 0.00001444443727472591,
+      "p_hold": 0.05487243671266513,
+      "p_hike": 0.9451131188500601,
+      "expected_bp": 27.590096666210446,
+      "implied_target_upper": 4.276,
+      "latent": 6.448361297836876,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
-          "value": 63.00021362304689,
-          "z": 2.7250893440367885,
-          "contribution": 4.296285082756755,
-          "beta": 1.5765666884126774
+          "value": 67.99975585937501,
+          "z": 2.9325735180278834,
+          "contribution": 4.113222376816308,
+          "beta": 1.4025982133202908
         },
         {
           "feature": "mkt_3m",
-          "value": 0.46249999999999947,
-          "z": 1.7943842367838063,
-          "contribution": 1.3550908694552075,
-          "beta": 0.7551843365967295
+          "value": 0.4637500000000001,
+          "z": 1.79855370249806,
+          "contribution": 1.4491594681766338,
+          "beta": 0.8057360011902102
         },
         {
           "feature": "mkt_1y",
-          "value": 0.7062499999999998,
-          "z": 1.1995790253990393,
-          "contribution": 0.871726427492791,
-          "beta": 0.7266936225421344
-        },
-        {
-          "feature": "breakeven_5y",
-          "value": 2.2785714285714285,
-          "z": 0.6545528950639504,
-          "contribution": 0.5458252899875473,
-          "beta": 0.8338902693787944
+          "value": 0.7050000000000001,
+          "z": 1.196986365364929,
+          "contribution": 0.91629993961134,
+          "beta": 0.7655057451986804
         },
         {
           "feature": "days_since_prev",
           "value": 182,
           "z": 5,
-          "contribution": 0.5403089798551003,
-          "beta": 0.10806179597102006
+          "contribution": 0.582638534458433,
+          "beta": 0.11652770689168661
         },
         {
           "feature": "ff_p_cut",
-          "value": 0.014875,
-          "z": -1.4741658354347933,
-          "contribution": 0.5388949216934352,
-          "beta": -0.3655592259296204
+          "value": 0.0146875,
+          "z": -1.4756026744999393,
+          "contribution": 0.5245009564686164,
+          "beta": -0.355448635010344
+        },
+        {
+          "feature": "breakeven_5y",
+          "value": 2.2421052631578946,
+          "z": 0.5728731055164475,
+          "contribution": 0.4885402948286852,
+          "beta": 0.8527897192664754
         },
         {
           "feature": "last_dir",
           "value": 1,
           "z": 1.2818116086944502,
-          "contribution": 0.5329656275490718,
-          "beta": 0.4157909196125222
+          "contribution": 0.4182185406937929,
+          "beta": 0.3262714566298526
         },
         {
           "feature": "mkt_2y",
-          "value": 0.8312499999999998,
-          "z": 0.6819271953731676,
-          "contribution": 0.40052596803064505,
-          "beta": 0.5873441780122396
+          "value": 0.8137499999999989,
+          "z": 0.6563278432405558,
+          "contribution": 0.37528628419364024,
+          "beta": 0.5717969884390401
         }
       ],
       "drivers_easing": [
@@ -1357,63 +1357,63 @@
           "feature": "sentiment",
           "value": 48,
           "z": -2.388536851668699,
-          "contribution": -0.767306523967003,
-          "beta": 0.32124541994440703
+          "contribution": -0.9164776183958528,
+          "beta": 0.38369833722916014
         },
         {
           "feature": "ff_p_hike",
-          "value": 0.97235,
+          "value": 0.9720125,
           "z": 5,
-          "contribution": -0.5621039886059688,
-          "beta": -0.11242079772119375
+          "contribution": -0.9094637740078924,
+          "beta": -0.18189275480157846
         },
         {
           "feature": "vacancy_ratio",
           "value": 1.0643746462931523,
           "z": 1.0322524651179195,
-          "contribution": -0.4300802728233622,
-          "beta": -0.41664252434043053
+          "contribution": -0.43219698685410324,
+          "beta": -0.4186931021809003
         },
         {
           "feature": "vix",
-          "value": 27.25888888888889,
-          "z": 1.0388325731204482,
-          "contribution": -0.2444334151379566,
-          "beta": -0.2352962560691824
+          "value": 27.358888888888888,
+          "z": 1.0521143842983134,
+          "contribution": -0.26847856099614725,
+          "beta": -0.25518001179615435
         },
         {
           "feature": "months_supply",
           "value": 8,
           "z": 1.0297548876688412,
-          "contribution": -0.15299122791729478,
-          "beta": -0.14857052852998473
-        },
-        {
-          "feature": "level",
-          "value": 4,
-          "z": 0.45962027496385277,
-          "contribution": -0.1092334842305209,
-          "beta": -0.23766028215163412
+          "contribution": -0.10893152365413518,
+          "beta": -0.10578393456401487
         },
         {
           "feature": "hpi_yoy",
           "value": 2.072123014063454,
           "z": -0.3738549425250116,
-          "contribution": -0.1059865893093256,
-          "beta": 0.2834965577651415
+          "contribution": -0.1009629405985467,
+          "beta": 0.2700591301980502
+        },
+        {
+          "feature": "level",
+          "value": 4,
+          "z": 0.45962027496385277,
+          "contribution": -0.10045617527176424,
+          "beta": -0.2185634114588716
         },
         {
           "feature": "months_since_move",
           "value": 7.260183968462549,
           "z": -0.2561116970784713,
-          "contribution": -0.07638232797535846,
-          "beta": 0.2982383422806156
+          "contribution": -0.07418727140298241,
+          "beta": 0.2896676420845074
         }
       ],
       "features": {
         "level": 4,
         "real_rate": 0.7819019321165097,
-        "taylor_gap": 0.24896464811844599,
+        "taylor_gap": 0.24933929066937832,
         "chg_12m": 0.25,
         "months_since_move": 7.260183968462549,
         "last_dir": 1,
@@ -1425,8 +1425,8 @@
         "core_pce_accel": -1.2008416064364758,
         "core_cpi_yoy": 2.831107695845003,
         "cpi_yoy": 4.041089133330056,
-        "breakeven_5y": 2.2785714285714285,
-        "real_10y": 2.7363636363636363,
+        "breakeven_5y": 2.2421052631578946,
+        "real_10y": 2.747142857142857,
         "unrate": 4.1,
         "unrate_gap": -0.5800000000000001,
         "unrate_chg_6m": -0.20000000000000018,
@@ -1448,50 +1448,50 @@
         "newsales_yoy": -4.884667571234735,
         "months_supply": 8,
         "hpi_yoy": 2.072123014063454,
-        "mortgage_spread": 2.228545454545455,
+        "mortgage_spread": 2.232095238095239,
         "mortgage_chg_6m": -0.08199999999999896,
-        "mkt_3m": 0.46249999999999947,
-        "mkt_1y": 0.7062499999999998,
-        "mkt_2y": 0.8312499999999998,
-        "slope_10y2y": 0.275,
-        "slope_10y3m": 0.625,
-        "d_2y_intermeeting": -0.0600000000000005,
-        "credit_spread": 1.56,
+        "mkt_3m": 0.4637500000000001,
+        "mkt_1y": 0.7050000000000001,
+        "mkt_2y": 0.8137499999999989,
+        "slope_10y2y": 0.25666666666666665,
+        "slope_10y3m": 0.5683333333333332,
+        "d_2y_intermeeting": -0.04500000000000082,
+        "credit_spread": 1.57625,
         "credit_chg": 0,
-        "vix": 27.25888888888889,
+        "vix": 27.358888888888888,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -12.573926925071078,
+        "equity_drawdown": -11.306856657762044,
         "oil_yoy": -7.585357114767854,
-        "ff_exp_move_bp": 63.00021362304689,
-        "ff_p_cut": 0.014875,
-        "ff_p_hike": 0.97235,
+        "ff_exp_move_bp": 67.99975585937501,
+        "ff_p_cut": 0.0146875,
+        "ff_p_hike": 0.9720125,
         "is_sep": 0,
         "days_since_prev": 182
       },
       "model": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-29T21:43:59",
+      "as_of": "2026-12-01T11:12:12",
       "market": {
-        "exp_move_bp": 63.00021362304689,
+        "exp_move_bp": 67.99975585937501,
         "source": "futures",
         "p_cut": 0,
         "p_hold": 0,
         "p_hike": 1,
         "call": "hike",
         "options_implied": {
-          "p_cut": 0.014875,
-          "p_hike": 0.97235,
+          "p_cut": 0.0146875,
+          "p_hike": 0.9720125,
           "note": "nearest SOFR-option window, not this meeting"
         }
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 149,
-        "days_to_meeting": 150,
+        "horizon_days": 147,
+        "days_to_meeting": 148,
         "handoff_days": 28,
         "handoff_date": "2027-03-30",
         "headline_source": "model",
@@ -1501,71 +1501,71 @@
             "horizon_days": 1,
             "n_scored": 234,
             "model_direction_all": 0.8418803418803419,
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "model_direction": 0.8426395939086294,
-            "market_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "model_direction": 0.8469387755102041,
+            "market_direction": 0.9081632653061225,
             "model_move_direction": 0.6461538461538462,
             "market_move_direction": 0.8307692307692308,
-            "model_false_alarm": 0.06060606060606061,
-            "market_false_alarm": 0.05303030303030303
+            "model_false_alarm": 0.05343511450381679,
+            "market_false_alarm": 0.05343511450381679
           },
           {
             "horizon_days": 7,
             "n_scored": 233,
             "model_direction_all": 0.8369098712446352,
-            "n": 188,
+            "n": 187,
             "n_moves": 61,
-            "n_holds": 127,
-            "model_direction": 0.8404255319148937,
-            "market_direction": 0.9574468085106383,
+            "n_holds": 126,
+            "model_direction": 0.8449197860962567,
+            "market_direction": 0.9572192513368984,
             "model_move_direction": 0.639344262295082,
             "market_move_direction": 0.9508196721311475,
-            "model_false_alarm": 0.06299212598425197,
-            "market_false_alarm": 0.03937007874015748
+            "model_false_alarm": 0.05555555555555555,
+            "market_false_alarm": 0.03968253968253968
           },
           {
             "horizon_days": 14,
             "n_scored": 225,
             "model_direction_all": 0.84,
-            "n": 165,
+            "n": 164,
             "n_moves": 50,
-            "n_holds": 115,
-            "model_direction": 0.8606060606060606,
-            "market_direction": 0.8848484848484849,
+            "n_holds": 114,
+            "model_direction": 0.8658536585365854,
+            "market_direction": 0.8841463414634146,
             "model_move_direction": 0.62,
             "market_move_direction": 0.86,
-            "model_false_alarm": 0.034782608695652174,
-            "market_false_alarm": 0.10434782608695652
+            "model_false_alarm": 0.02631578947368421,
+            "market_false_alarm": 0.10526315789473684
           },
           {
             "horizon_days": 21,
             "n_scored": 219,
             "model_direction_all": 0.8082191780821918,
-            "n": 132,
+            "n": 131,
             "n_moves": 37,
-            "n_holds": 95,
-            "model_direction": 0.8484848484848485,
-            "market_direction": 0.8787878787878788,
+            "n_holds": 94,
+            "model_direction": 0.8549618320610687,
+            "market_direction": 0.8778625954198473,
             "model_move_direction": 0.5945945945945946,
             "market_move_direction": 0.8378378378378378,
-            "model_false_alarm": 0.05263157894736842,
-            "market_false_alarm": 0.10526315789473684
+            "model_false_alarm": 0.0425531914893617,
+            "market_false_alarm": 0.10638297872340426
           },
           {
             "horizon_days": 28,
             "n_scored": 216,
             "model_direction_all": 0.8240740740740741,
-            "n": 130,
+            "n": 129,
             "n_moves": 35,
-            "n_holds": 95,
-            "model_direction": 0.8538461538461538,
-            "market_direction": 0.8692307692307693,
+            "n_holds": 94,
+            "model_direction": 0.8604651162790697,
+            "market_direction": 0.8682170542635659,
             "model_move_direction": 0.5714285714285714,
             "market_move_direction": 0.9428571428571428,
-            "model_false_alarm": 0.042105263157894736,
-            "market_false_alarm": 0.15789473684210525
+            "model_false_alarm": 0.031914893617021274,
+            "market_false_alarm": 0.1595744680851064
           },
           {
             "horizon_days": 42,
@@ -1590,77 +1590,77 @@
       "meeting": "2027-06-09",
       "start": "2027-06-08",
       "sep": false,
-      "days_away": 192,
+      "days_away": 190,
       "current_target_upper": 4,
       "probs": {
-        "cut50+": 1.381761748874262e-8,
-        "cut25": 3.987280101094904e-7,
-        "hold": 0.001995344496866553,
-        "hike25": 0.24715298082145012,
-        "hike50+": 0.7508512621360557
+        "cut50+": 4.1958231491026556e-8,
+        "cut25": 0.0000011586222199207272,
+        "hold": 0.004802527226561197,
+        "hike25": 0.4081494502949652,
+        "hike50+": 0.5870468218980223
       },
-      "p_cut": 4.12545627598233e-7,
-      "p_hold": 0.001995344496866553,
-      "p_hike": 0.9980042429575058,
-      "expected_bp": 53.107017572238384,
-      "implied_target_upper": 4.531,
-      "latent": 9.881834808839415,
+      "p_cut": 0.0000012005804514117536,
+      "p_hold": 0.004802527226561197,
+      "p_hike": 0.9951962721929875,
+      "expected_bp": 46.894131038055555,
+      "implied_target_upper": 4.469,
+      "latent": 8.935878769197394,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
-          "value": 97.85749162946438,
-          "z": 4.28800039767493,
-          "contribution": 6.760318586874607,
-          "beta": 1.5765666884126774
+          "value": 106.4285714285715,
+          "z": 4.648830762018427,
+          "contribution": 6.520441720835452,
+          "beta": 1.4025982133202908
         },
         {
           "feature": "mkt_3m",
-          "value": 0.46249999999999947,
-          "z": 1.7943842367838063,
-          "contribution": 1.3550908694552075,
-          "beta": 0.7551843365967295
+          "value": 0.4637500000000001,
+          "z": 1.79855370249806,
+          "contribution": 1.4491594681766338,
+          "beta": 0.8057360011902102
         },
         {
           "feature": "mkt_1y",
-          "value": 0.7062499999999998,
-          "z": 1.1995790253990393,
-          "contribution": 0.871726427492791,
-          "beta": 0.7266936225421344
-        },
-        {
-          "feature": "breakeven_5y",
-          "value": 2.2785714285714285,
-          "z": 0.6545528950639504,
-          "contribution": 0.5458252899875473,
-          "beta": 0.8338902693787944
+          "value": 0.7050000000000001,
+          "z": 1.196986365364929,
+          "contribution": 0.91629993961134,
+          "beta": 0.7655057451986804
         },
         {
           "feature": "days_since_prev",
           "value": 224,
           "z": 5,
-          "contribution": 0.5403089798551003,
-          "beta": 0.10806179597102006
+          "contribution": 0.582638534458433,
+          "beta": 0.11652770689168661
         },
         {
           "feature": "ff_p_cut",
-          "value": 0.014875,
-          "z": -1.4741658354347933,
-          "contribution": 0.5388949216934352,
-          "beta": -0.3655592259296204
+          "value": 0.0146875,
+          "z": -1.4756026744999393,
+          "contribution": 0.5245009564686164,
+          "beta": -0.355448635010344
+        },
+        {
+          "feature": "breakeven_5y",
+          "value": 2.2421052631578946,
+          "z": 0.5728731055164475,
+          "contribution": 0.4885402948286852,
+          "beta": 0.8527897192664754
         },
         {
           "feature": "last_dir",
           "value": 1,
           "z": 1.2818116086944502,
-          "contribution": 0.5329656275490718,
-          "beta": 0.4157909196125222
+          "contribution": 0.4182185406937929,
+          "beta": 0.3262714566298526
         },
         {
           "feature": "mkt_2y",
-          "value": 0.8312499999999998,
-          "z": 0.6819271953731676,
-          "contribution": 0.40052596803064505,
-          "beta": 0.5873441780122396
+          "value": 0.8137499999999989,
+          "z": 0.6563278432405558,
+          "contribution": 0.37528628419364024,
+          "beta": 0.5717969884390401
         }
       ],
       "drivers_easing": [
@@ -1668,63 +1668,63 @@
           "feature": "sentiment",
           "value": 48,
           "z": -2.388536851668699,
-          "contribution": -0.767306523967003,
-          "beta": 0.32124541994440703
+          "contribution": -0.9164776183958528,
+          "beta": 0.38369833722916014
         },
         {
           "feature": "ff_p_hike",
-          "value": 0.97235,
+          "value": 0.9720125,
           "z": 5,
-          "contribution": -0.5621039886059688,
-          "beta": -0.11242079772119375
+          "contribution": -0.9094637740078924,
+          "beta": -0.18189275480157846
         },
         {
           "feature": "vacancy_ratio",
           "value": 1.0643746462931523,
           "z": 1.0322524651179195,
-          "contribution": -0.4300802728233622,
-          "beta": -0.41664252434043053
+          "contribution": -0.43219698685410324,
+          "beta": -0.4186931021809003
         },
         {
           "feature": "vix",
-          "value": 27.25888888888889,
-          "z": 1.0388325731204482,
-          "contribution": -0.2444334151379566,
-          "beta": -0.2352962560691824
+          "value": 27.358888888888888,
+          "z": 1.0521143842983134,
+          "contribution": -0.26847856099614725,
+          "beta": -0.25518001179615435
         },
         {
           "feature": "months_supply",
           "value": 8,
           "z": 1.0297548876688412,
-          "contribution": -0.15299122791729478,
-          "beta": -0.14857052852998473
-        },
-        {
-          "feature": "level",
-          "value": 4,
-          "z": 0.45962027496385277,
-          "contribution": -0.1092334842305209,
-          "beta": -0.23766028215163412
+          "contribution": -0.10893152365413518,
+          "beta": -0.10578393456401487
         },
         {
           "feature": "hpi_yoy",
           "value": 2.072123014063454,
           "z": -0.3738549425250116,
-          "contribution": -0.1059865893093256,
-          "beta": 0.2834965577651415
+          "contribution": -0.1009629405985467,
+          "beta": 0.2700591301980502
         },
         {
-          "feature": "zlb",
-          "value": 0,
-          "z": -0.568525443902062,
-          "contribution": -0.054725129966012254,
-          "beta": 0.09625801369663864
+          "feature": "level",
+          "value": 4,
+          "z": 0.45962027496385277,
+          "contribution": -0.10045617527176424,
+          "beta": -0.2185634114588716
+        },
+        {
+          "feature": "claims_yoy",
+          "value": -12.541993281075026,
+          "z": -0.1653989906859556,
+          "contribution": -0.05635229869577454,
+          "beta": 0.34070521508061136
         }
       ],
       "features": {
         "level": 4,
         "real_rate": 0.7819019321165097,
-        "taylor_gap": 0.2863780149601123,
+        "taylor_gap": 0.28675135992886247,
         "chg_12m": 0.25,
         "months_since_move": 8.639947437582128,
         "last_dir": 1,
@@ -1736,8 +1736,8 @@
         "core_pce_accel": -1.2008416064364758,
         "core_cpi_yoy": 2.831107695845003,
         "cpi_yoy": 4.041089133330056,
-        "breakeven_5y": 2.2785714285714285,
-        "real_10y": 2.7363636363636363,
+        "breakeven_5y": 2.2421052631578946,
+        "real_10y": 2.747142857142857,
         "unrate": 4.1,
         "unrate_gap": -0.5800000000000001,
         "unrate_chg_6m": -0.20000000000000018,
@@ -1759,50 +1759,50 @@
         "newsales_yoy": -4.884667571234735,
         "months_supply": 8,
         "hpi_yoy": 2.072123014063454,
-        "mortgage_spread": 2.228545454545455,
+        "mortgage_spread": 2.232095238095239,
         "mortgage_chg_6m": 0,
-        "mkt_3m": 0.46249999999999947,
-        "mkt_1y": 0.7062499999999998,
-        "mkt_2y": 0.8312499999999998,
-        "slope_10y2y": 0.275,
-        "slope_10y3m": 0.625,
-        "d_2y_intermeeting": -0.0600000000000005,
-        "credit_spread": 1.56,
+        "mkt_3m": 0.4637500000000001,
+        "mkt_1y": 0.7050000000000001,
+        "mkt_2y": 0.8137499999999989,
+        "slope_10y2y": 0.25666666666666665,
+        "slope_10y3m": 0.5683333333333332,
+        "d_2y_intermeeting": -0.04500000000000082,
+        "credit_spread": 1.57625,
         "credit_chg": 0,
-        "vix": 27.25888888888889,
+        "vix": 27.358888888888888,
         "nfci": -0.444,
         "equity_3m": 0,
-        "equity_drawdown": -12.573926925071078,
+        "equity_drawdown": -11.306856657762044,
         "oil_yoy": -8.434638732509669,
-        "ff_exp_move_bp": 97.85749162946438,
-        "ff_p_cut": 0.014875,
-        "ff_p_hike": 0.97235,
+        "ff_exp_move_bp": 106.4285714285715,
+        "ff_p_cut": 0.0146875,
+        "ff_p_hike": 0.9720125,
         "is_sep": 0,
         "days_since_prev": 224
       },
       "model": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_to": "2026-10-28"
       },
-      "as_of": "2026-11-29T21:43:59",
+      "as_of": "2026-12-01T11:12:12",
       "market": {
-        "exp_move_bp": 97.85749162946438,
+        "exp_move_bp": 106.4285714285715,
         "source": "futures",
         "p_cut": 0,
         "p_hold": 0,
         "p_hike": 1,
         "call": "hike",
         "options_implied": {
-          "p_cut": 0.014875,
-          "p_hike": 0.97235,
+          "p_cut": 0.0146875,
+          "p_hike": 0.9720125,
           "note": "nearest SOFR-option window, not this meeting"
         }
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 191,
-        "days_to_meeting": 192,
+        "horizon_days": 189,
+        "days_to_meeting": 190,
         "handoff_days": 28,
         "handoff_date": "2027-05-11",
         "headline_source": "model",
@@ -1812,71 +1812,71 @@
             "horizon_days": 1,
             "n_scored": 234,
             "model_direction_all": 0.8418803418803419,
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "model_direction": 0.8426395939086294,
-            "market_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "model_direction": 0.8469387755102041,
+            "market_direction": 0.9081632653061225,
             "model_move_direction": 0.6461538461538462,
             "market_move_direction": 0.8307692307692308,
-            "model_false_alarm": 0.06060606060606061,
-            "market_false_alarm": 0.05303030303030303
+            "model_false_alarm": 0.05343511450381679,
+            "market_false_alarm": 0.05343511450381679
           },
           {
             "horizon_days": 7,
             "n_scored": 233,
             "model_direction_all": 0.8369098712446352,
-            "n": 188,
+            "n": 187,
             "n_moves": 61,
-            "n_holds": 127,
-            "model_direction": 0.8404255319148937,
-            "market_direction": 0.9574468085106383,
+            "n_holds": 126,
+            "model_direction": 0.8449197860962567,
+            "market_direction": 0.9572192513368984,
             "model_move_direction": 0.639344262295082,
             "market_move_direction": 0.9508196721311475,
-            "model_false_alarm": 0.06299212598425197,
-            "market_false_alarm": 0.03937007874015748
+            "model_false_alarm": 0.05555555555555555,
+            "market_false_alarm": 0.03968253968253968
           },
           {
             "horizon_days": 14,
             "n_scored": 225,
             "model_direction_all": 0.84,
-            "n": 165,
+            "n": 164,
             "n_moves": 50,
-            "n_holds": 115,
-            "model_direction": 0.8606060606060606,
-            "market_direction": 0.8848484848484849,
+            "n_holds": 114,
+            "model_direction": 0.8658536585365854,
+            "market_direction": 0.8841463414634146,
             "model_move_direction": 0.62,
             "market_move_direction": 0.86,
-            "model_false_alarm": 0.034782608695652174,
-            "market_false_alarm": 0.10434782608695652
+            "model_false_alarm": 0.02631578947368421,
+            "market_false_alarm": 0.10526315789473684
           },
           {
             "horizon_days": 21,
             "n_scored": 219,
             "model_direction_all": 0.8082191780821918,
-            "n": 132,
+            "n": 131,
             "n_moves": 37,
-            "n_holds": 95,
-            "model_direction": 0.8484848484848485,
-            "market_direction": 0.8787878787878788,
+            "n_holds": 94,
+            "model_direction": 0.8549618320610687,
+            "market_direction": 0.8778625954198473,
             "model_move_direction": 0.5945945945945946,
             "market_move_direction": 0.8378378378378378,
-            "model_false_alarm": 0.05263157894736842,
-            "market_false_alarm": 0.10526315789473684
+            "model_false_alarm": 0.0425531914893617,
+            "market_false_alarm": 0.10638297872340426
           },
           {
             "horizon_days": 28,
             "n_scored": 216,
             "model_direction_all": 0.8240740740740741,
-            "n": 130,
+            "n": 129,
             "n_moves": 35,
-            "n_holds": 95,
-            "model_direction": 0.8538461538461538,
-            "market_direction": 0.8692307692307693,
+            "n_holds": 94,
+            "model_direction": 0.8604651162790697,
+            "market_direction": 0.8682170542635659,
             "model_move_direction": 0.5714285714285714,
             "market_move_direction": 0.9428571428571428,
-            "model_false_alarm": 0.042105263157894736,
-            "market_false_alarm": 0.15789473684210525
+            "model_false_alarm": 0.031914893617021274,
+            "market_false_alarm": 0.1595744680851064
           },
           {
             "horizon_days": 42,
@@ -1899,7 +1899,7 @@
     }
   ],
   "watch": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-01",
     "current_target_upper": 4,
     "current_range": "375-400",
     "effr_start": 3.88,
@@ -1911,50 +1911,50 @@
         "start": "2026-12-08",
         "sep": true,
         "effective": "2026-12-10",
-        "days_away": 10,
+        "days_away": 8,
         "contract": "ZQZ26",
         "contract_month": "2026-12",
-        "contract_price": 95.945,
-        "contract_rate": 4.055000305175781,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.9275,
+        "contract_rate": 4.072502136230469,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
         "rate_in": 3.88,
         "rate_in_source": "EFFR, 10-day median",
-        "implied_effr": 4.126591339111328,
-        "move_bp": 24.65913391113279,
-        "cum_bp": 24.65913391113279,
-        "tree_mean_bp": 24.659134,
-        "implied_target_upper": 4.2466,
+        "implied_effr": 4.151253010142933,
+        "move_bp": 27.125301014293335,
+        "cum_bp": 27.125301014293335,
+        "tree_mean_bp": 27.125301000000004,
+        "implied_target_upper": 4.2713,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 0.01363463999999992,
-          "p_hike": 0.9863653600000001,
+          "p_hold": 0,
+          "p_hike": 1,
           "outcomes": {
-            "0": 0.01363463999999992,
-            "25": 0.9863653600000001
+            "25": 0.9149879599999999,
+            "50": 0.08501204000000007
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.01363463999999992,
-          "p_higher": 0.9863653600000001
+          "p_unchanged": 0,
+          "p_higher": 1
         },
         "ranges": [
+          {
+            "lower": 4.25,
+            "upper": 4.5,
+            "label": "425-450",
+            "change_bp": 50,
+            "p": 0.08501204000000007
+          },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.9863653600000001
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.01363463999999992
+            "p": 0.9149879599999999
           }
         ],
         "most_likely": "400-425"
@@ -1964,57 +1964,57 @@
         "start": "2027-01-26",
         "sep": false,
         "effective": "2027-01-28",
-        "days_away": 59,
+        "days_away": 57,
         "contract": "ZQG27",
         "contract_month": "2027-02",
-        "contract_price": 95.71,
-        "contract_rate": 4.290000915527344,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.685,
+        "contract_rate": 4.31500244140625,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "next-month contract, outright",
         "next_month_has_meeting": false,
-        "rate_in": 4.126591339111328,
+        "rate_in": 4.151253010142933,
         "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.290000915527344,
-        "move_bp": 16.340957641601594,
-        "cum_bp": 41.00009155273439,
-        "tree_mean_bp": 41.000092,
-        "implied_target_upper": 4.41,
+        "implied_effr": 4.31500244140625,
+        "move_bp": 16.374943126331676,
+        "cum_bp": 43.500244140625014,
+        "tree_mean_bp": 43.500244,
+        "implied_target_upper": 4.435,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 0.34636168,
-          "p_hike": 0.65363832,
+          "p_hold": 0.3450022800000001,
+          "p_hike": 0.6549977199999999,
           "outcomes": {
-            "0": 0.34636168,
-            "25": 0.65363832
+            "0": 0.3450022800000001,
+            "25": 0.6549977199999999
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.004722516816595172,
-          "p_higher": 0.9952774831834048
+          "p_unchanged": 0,
+          "p_higher": 1
         },
         "ranges": [
+          {
+            "lower": 4.5,
+            "upper": 4.75,
+            "label": "450-475",
+            "change_bp": 75,
+            "p": 0.05568269237254884
+          },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.6447261968165953
+            "p": 0.6286443752549022
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.35055128636680954
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.004722516816595172
+            "p": 0.3156729323725489
           }
         ],
         "most_likely": "425-450"
@@ -2024,102 +2024,35 @@
         "start": "2027-03-16",
         "sep": false,
         "effective": "2027-03-18",
-        "days_away": 108,
+        "days_away": 106,
         "contract": "ZQH27",
         "contract_month": "2027-03",
-        "contract_price": 95.635,
-        "contract_rate": 4.364997863769531,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.605,
+        "contract_rate": 4.394996643066406,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
-        "rate_in": 4.290000915527344,
+        "rate_in": 4.31500244140625,
         "rate_in_source": "anchor month 2027-02 (ZQG27)",
-        "implied_effr": 4.456065586635044,
-        "move_bp": 16.60646711077005,
-        "cum_bp": 57.60655866350444,
-        "tree_mean_bp": 57.606559000000004,
-        "implied_target_upper": 4.5761,
+        "implied_effr": 4.492132459368025,
+        "move_bp": 17.71300179617752,
+        "cum_bp": 61.21324593680253,
+        "tree_mean_bp": 61.213246000000005,
+        "implied_target_upper": 4.6121,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 0.33574132,
-          "p_hike": 0.66425868,
+          "p_hold": 0.29147992,
+          "p_hike": 0.70852008,
           "outcomes": {
-            "0": 0.33574132,
-            "25": 0.66425868
+            "0": 0.29147992,
+            "25": 0.70852008
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.001585544029725861,
-          "p_higher": 0.9984144559702741
-        },
-        "ranges": [
-          {
-            "lower": 4.5,
-            "upper": 4.75,
-            "label": "450-475",
-            "change_bp": 75,
-            "p": 0.4282649724588118
-          },
-          {
-            "lower": 4.25,
-            "upper": 4.5,
-            "label": "425-450",
-            "change_bp": 50,
-            "p": 0.44931795911210237
-          },
-          {
-            "lower": 4,
-            "upper": 4.25,
-            "label": "400-425",
-            "change_bp": 25,
-            "p": 0.12083152439935996
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.001585544029725861
-          }
-        ],
-        "most_likely": "425-450"
-      },
-      {
-        "meeting": "2027-04-28",
-        "start": "2027-04-27",
-        "sep": false,
-        "effective": "2027-04-29",
-        "days_away": 150,
-        "contract": "ZQK27",
-        "contract_month": "2027-05",
-        "contract_price": 95.49,
-        "contract_rate": 4.510002136230469,
-        "quote_date": "2026-11-27",
-        "stale": false,
-        "method": "next-month contract, outright",
-        "next_month_has_meeting": false,
-        "rate_in": 4.456065586635044,
-        "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.510002136230469,
-        "move_bp": 5.393654959542449,
-        "cum_bp": 63.00021362304689,
-        "tree_mean_bp": 63.000214,
-        "implied_target_upper": 4.63,
-        "this_meeting": {
-          "p_cut": 0,
-          "p_hold": 0.7842538,
-          "p_hike": 0.2157462,
-          "outcomes": {
-            "0": 0.7842538,
-            "25": 0.2157462
-          }
-        },
-        "vs_today": {
-          "p_lower": 0,
-          "p_unchanged": 0.0012434689303798194,
-          "p_higher": 0.9987565310696203
+          "p_unchanged": 0,
+          "p_higher": 1
         },
         "ranges": [
           {
@@ -2127,35 +2060,102 @@
             "upper": 5,
             "label": "475-500",
             "change_bp": 100,
-            "p": 0.0923965404010933
+            "p": 0.0394523056544137
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 75,
-            "p": 0.43280707432790994
+            "p": 0.46163754976528854
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.3784482590712801
+            "p": 0.40689782350618187
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.09510465726933681
+            "p": 0.09201232107411597
+          }
+        ],
+        "most_likely": "450-475"
+      },
+      {
+        "meeting": "2027-04-28",
+        "start": "2027-04-27",
+        "sep": false,
+        "effective": "2027-04-29",
+        "days_away": 148,
+        "contract": "ZQK27",
+        "contract_month": "2027-05",
+        "contract_price": 95.44,
+        "contract_rate": 4.55999755859375,
+        "quote_date": "2026-12-01",
+        "stale": false,
+        "method": "next-month contract, outright",
+        "next_month_has_meeting": false,
+        "rate_in": 4.492132459368025,
+        "rate_in_source": "previous meeting's implied rate",
+        "implied_effr": 4.55999755859375,
+        "move_bp": 6.786509922572481,
+        "cum_bp": 67.99975585937501,
+        "tree_mean_bp": 67.999756,
+        "implied_target_upper": 4.68,
+        "this_meeting": {
+          "p_cut": 0,
+          "p_hold": 0.7285396,
+          "p_hike": 0.2714604,
+          "outcomes": {
+            "0": 0.7285396,
+            "25": 0.2714604
+          }
+        },
+        "vs_today": {
+          "p_lower": 0,
+          "p_unchanged": 0,
+          "p_higher": 1
+        },
+        "ranges": [
+          {
+            "lower": 5,
+            "upper": 5.25,
+            "label": "500-525",
+            "change_bp": 125,
+            "p": 0.010709738673869403
           },
           {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.0012434689303798194
+            "lower": 4.75,
+            "upper": 5,
+            "label": "475-500",
+            "change_bp": 100,
+            "p": 0.1540588808948494
+          },
+          {
+            "lower": 4.5,
+            "upper": 4.75,
+            "label": "450-475",
+            "change_bp": 75,
+            "p": 0.44677788177910094
+          },
+          {
+            "lower": 4.25,
+            "upper": 4.5,
+            "label": "425-450",
+            "change_bp": 50,
+            "p": 0.32141887906177224
+          },
+          {
+            "lower": 4,
+            "upper": 4.25,
+            "label": "400-425",
+            "change_bp": 25,
+            "p": 0.06703461959040802
           }
         ],
         "most_likely": "450-475"
@@ -2165,78 +2165,78 @@
         "start": "2027-06-08",
         "sep": false,
         "effective": "2027-06-10",
-        "days_away": 192,
+        "days_away": 190,
         "contract": "ZQM27",
         "contract_month": "2027-06",
-        "contract_price": 95.435,
-        "contract_rate": 4.56500244140625,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.375,
+        "contract_rate": 4.625,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
-        "rate_in": 4.510002136230469,
+        "rate_in": 4.55999755859375,
         "rate_in_source": "anchor month 2027-05 (ZQK27)",
-        "implied_effr": 4.5885740007672995,
-        "move_bp": 7.857186453683074,
-        "cum_bp": 70.85740007672996,
-        "tree_mean_bp": 70.85740000000001,
-        "implied_target_upper": 4.7086,
+        "implied_effr": 4.652858189174107,
+        "move_bp": 9.286063058035676,
+        "cum_bp": 77.2858189174107,
+        "tree_mean_bp": 77.285819,
+        "implied_target_upper": 4.7729,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 0.68571256,
-          "p_hike": 0.31428744,
+          "p_hold": 0.62855748,
+          "p_hike": 0.37144252,
           "outcomes": {
-            "0": 0.68571256,
-            "25": 0.31428744
+            "0": 0.62855748,
+            "25": 0.37144252
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.0008526622635312078,
-          "p_higher": 0.9991473377364689
+          "p_unchanged": 0,
+          "p_higher": 1
         },
         "ranges": [
+          {
+            "lower": 5.25,
+            "upper": 5.5,
+            "label": "525-550",
+            "change_bp": 150,
+            "p": 0.0039780523215635095
+          },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 125,
-            "p": 0.029039072147516186
+            "p": 0.06395570530026862
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 100,
-            "p": 0.19938329565798565
+            "p": 0.262787164235178
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 75,
-            "p": 0.41572278143947083
+            "p": 0.40021421790508954
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.28939692382056803
+            "p": 0.22692974867539487
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.06560526467092818
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.0008526622635312078
+            "p": 0.042135111562505496
           }
         ],
         "most_likely": "450-475"
@@ -2246,85 +2246,85 @@
         "start": "2027-07-27",
         "sep": false,
         "effective": "2027-07-29",
-        "days_away": 241,
+        "days_away": 239,
         "contract": "ZQQ27",
         "contract_month": "2027-08",
-        "contract_price": 95.405,
-        "contract_rate": 4.595001220703125,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.34,
+        "contract_rate": 4.660003662109375,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "next-month contract, outright",
         "next_month_has_meeting": false,
-        "rate_in": 4.5885740007672995,
+        "rate_in": 4.652858189174107,
         "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.595001220703125,
-        "move_bp": 0.6427219935825512,
-        "cum_bp": 71.50012207031251,
-        "tree_mean_bp": 71.50012199999999,
-        "implied_target_upper": 4.715,
+        "implied_effr": 4.660003662109375,
+        "move_bp": 0.7145472935268238,
+        "cum_bp": 78.00036621093751,
+        "tree_mean_bp": 78.000366,
+        "implied_target_upper": 4.78,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 0.97429112,
-          "p_hike": 0.02570888,
+          "p_hold": 0.97141812,
+          "p_hike": 0.02858188,
           "outcomes": {
-            "0": 0.97429112,
-            "25": 0.02570888
+            "0": 0.97141812,
+            "25": 0.02858188
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.0008307412717175556,
-          "p_higher": 0.9991692587282825
+          "p_unchanged": 0,
+          "p_higher": 1
         },
         "ranges": [
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 175,
+            "p": 0.00011370021408864964
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 150,
-            "p": 0.0007465620211518359
+            "p": 0.005692326401682502
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 125,
-            "p": 0.033418431348440025
+            "p": 0.06963868219977112
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 100,
-            "p": 0.20494514153720353
+            "p": 0.266715087791925
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 75,
-            "p": 0.4124750851250494
+            "p": 0.39526142199970277
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.283643490910489
+            "p": 0.22164797053279073
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.06394054778594871
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.0008307412717175556
+            "p": 0.04093081086003936
           }
         ],
         "most_likely": "450-475"
@@ -2334,84 +2334,92 @@
         "start": "2027-09-14",
         "sep": false,
         "effective": "2027-09-16",
-        "days_away": 290,
+        "days_away": 288,
         "contract": "ZQU27",
         "contract_month": "2027-09",
-        "contract_price": 95.405,
-        "contract_rate": 4.595001220703125,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.335,
+        "contract_rate": 4.665000915527344,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
-        "rate_in": 4.595001220703125,
+        "rate_in": 4.660003662109375,
         "rate_in_source": "anchor month 2027-08 (ZQQ27)",
-        "implied_effr": 4.595001220703125,
-        "move_bp": 0,
-        "cum_bp": 71.50012207031251,
-        "tree_mean_bp": 71.50012199999999,
-        "implied_target_upper": 4.715,
+        "implied_effr": 4.6699981689453125,
+        "move_bp": 0.99945068359375,
+        "cum_bp": 78.99981689453126,
+        "tree_mean_bp": 78.99981699999998,
+        "implied_target_upper": 4.79,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 1,
-          "p_hike": 0,
+          "p_hold": 0.96002196,
+          "p_hike": 0.03997804,
           "outcomes": {
-            "0": 1
+            "0": 0.96002196,
+            "25": 0.03997804
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.0008307412717175556,
-          "p_higher": 0.9991692587282825
+          "p_unchanged": 0,
+          "p_higher": 0.9999999999999998
         },
         "ranges": [
+          {
+            "lower": 5.75,
+            "upper": 6,
+            "label": "575-600",
+            "change_bp": 200,
+            "p": 0.0000045455117068445976
+          },
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 175,
+            "p": 0.0003367227549613241
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 150,
-            "p": 0.0007465620211518359
+            "p": 0.008248776371632719
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 125,
-            "p": 0.033418431348440025
+            "p": 0.07751741062559046
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 100,
-            "p": 0.20494514153720353
+            "p": 0.27185411828273687
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 75,
-            "p": 0.4124750851250494
+            "p": 0.38832069649242035
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.283643490910489
+            "p": 0.21442325269470702
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.06394054778594871
-          },
-          {
-            "lower": 3.75,
-            "upper": 4,
-            "label": "375-400",
-            "change_bp": 0,
-            "p": 0.0008307412717175556
+            "p": 0.03929447726624426
           }
         ],
         "most_likely": "450-475"
@@ -2421,92 +2429,99 @@
         "start": "2027-10-26",
         "sep": false,
         "effective": "2027-10-28",
-        "days_away": 332,
+        "days_away": 330,
         "contract": "ZQX27",
         "contract_month": "2027-11",
-        "contract_price": 95.435,
-        "contract_rate": 4.56500244140625,
-        "quote_date": "2026-11-27",
+        "contract_price": 95.355,
+        "contract_rate": 4.644996643066406,
+        "quote_date": "2026-12-01",
         "stale": false,
         "method": "next-month contract, outright",
         "next_month_has_meeting": false,
-        "rate_in": 4.595001220703125,
+        "rate_in": 4.6699981689453125,
         "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.56500244140625,
-        "move_bp": -2.9998779296875,
-        "cum_bp": 68.50024414062501,
-        "tree_mean_bp": 68.500244,
-        "implied_target_upper": 4.685,
+        "implied_effr": 4.644996643066406,
+        "move_bp": -2.500152587890625,
+        "cum_bp": 76.49966430664064,
+        "tree_mean_bp": 76.49966400000001,
+        "implied_target_upper": 4.765,
         "this_meeting": {
-          "p_cut": 0.11999512000000001,
-          "p_hold": 0.88000488,
+          "p_cut": 0.10000611999999998,
+          "p_hold": 0.89999388,
           "p_hike": 0,
           "outcomes": {
-            "0": 0.88000488,
-            "-25": 0.11999512000000001
+            "0": 0.89999388,
+            "-25": 0.10000611999999998
           }
         },
         "vs_today": {
-          "p_lower": 0.00009968489858870071,
-          "p_unchanged": 0.008403610077569505,
-          "p_higher": 0.9914967050238418
+          "p_lower": 0,
+          "p_unchanged": 0.003929688208825295,
+          "p_higher": 0.9960703117911748
         },
         "ranges": [
+          {
+            "lower": 5.75,
+            "upper": 6,
+            "label": "575-600",
+            "change_bp": 200,
+            "p": 0.000004090932717628493
+          },
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 175,
+            "p": 0.0003035029977111475
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 150,
-            "p": 0.0006569782218362788
+            "p": 0.007457522588197447
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 125,
-            "p": 0.029497966467887757
+            "p": 0.07059012327615306
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 100,
-            "p": 0.18436277336489762
+            "p": 0.25241925817637145
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 75,
-            "p": 0.3875725046406326
+            "p": 0.3766733258959934
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 50,
-            "p": 0.2991026535180565
+            "p": 0.23181406132683444
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 25,
-            "p": 0.0903038288105311
+            "p": 0.05680842659719616
           },
           {
             "lower": 3.75,
             "upper": 4,
             "label": "375-400",
             "change_bp": 0,
-            "p": 0.008403610077569505
-          },
-          {
-            "lower": 3.5,
-            "upper": 3.75,
-            "label": "350-375",
-            "change_bp": -25,
-            "p": 0.00009968489858870071
+            "p": 0.003929688208825295
           }
         ],
         "most_likely": "450-475"
@@ -2517,52 +2532,52 @@
     "options_check": {
       "source": "https://www.atlantafed.org/research-and-data/data/market-probability-tracker",
       "licence": "Federal Reserve Bank of Atlanta; CME Group market data used with permission. Personal and educational use only.",
-      "report_date": "2026-11-25",
+      "report_date": "2026-11-27",
       "rows": [
         {
           "window": "2026-12-16",
           "meeting": "2026-12-09",
-          "options_p_higher": 0.9690000000000001,
-          "options_p_lower": 0.0139,
-          "futures_p_higher": 0.9863653600000001,
+          "options_p_higher": 0.9759,
+          "options_p_lower": 0.0125,
+          "futures_p_higher": 1,
           "futures_p_lower": 0,
-          "gap_higher": 0.017365359999999996
+          "gap_higher": 0.02410000000000001
         },
         {
           "window": "2027-03-17",
           "meeting": "2027-01-27",
-          "options_p_higher": 0.8964,
-          "options_p_lower": 0.053200000000000004,
-          "futures_p_higher": 0.9952774831834048,
+          "options_p_higher": 0.9176000000000001,
+          "options_p_lower": 0.0431,
+          "futures_p_higher": 1,
           "futures_p_lower": 0,
-          "gap_higher": 0.09887748318340484
+          "gap_higher": 0.08239999999999992
         },
         {
           "window": "2027-06-16",
           "meeting": "2027-06-09",
-          "options_p_higher": 0.8251000000000001,
-          "options_p_lower": 0.128,
-          "futures_p_higher": 0.9991473377364689,
+          "options_p_higher": 0.8445999999999999,
+          "options_p_lower": 0.1134,
+          "futures_p_higher": 1,
           "futures_p_lower": 0,
-          "gap_higher": 0.17404733773646885
+          "gap_higher": 0.1554000000000001
         },
         {
           "window": "2027-09-15",
           "meeting": "2027-07-28",
-          "options_p_higher": 0.7683,
-          "options_p_lower": 0.17980000000000002,
-          "futures_p_higher": 0.9991692587282825,
+          "options_p_higher": 0.7925,
+          "options_p_lower": 0.1595,
+          "futures_p_higher": 1,
           "futures_p_lower": 0,
-          "gap_higher": 0.23086925872828257
+          "gap_higher": 0.20750000000000002
         },
         {
           "window": "2027-12-15",
           "meeting": "2027-10-27",
-          "options_p_higher": 0.7099,
-          "options_p_lower": 0.2285,
-          "futures_p_higher": 0.9914967050238418,
-          "futures_p_lower": 0.00009968489858870071,
-          "gap_higher": 0.2815967050238418
+          "options_p_higher": 0.7379000000000001,
+          "options_p_lower": 0.2078,
+          "futures_p_higher": 0.9960703117911748,
+          "futures_p_lower": 0,
+          "gap_higher": 0.25817031179117467
         }
       ]
     }
@@ -2574,14 +2589,14 @@
       "to": "2026-10-28",
       "accuracy_5class": 0.8205128205128205,
       "accuracy_direction": 0.8418803418803419,
-      "log_loss": 0.4989477941094407,
-      "brier": 0.2669573923946189,
-      "mae_bp": 6.8219855794975475,
+      "log_loss": 0.5072275556065314,
+      "brier": 0.2682434540441636,
+      "mae_bp": 6.861777715413558,
       "baseline_always_hold": 0.688034188034188,
       "baseline_market_direction": 0.6581196581196581,
       "baseline_persistence": 0.7863247863247863,
-      "baseline_futures_direction": 0.9086294416243654,
-      "baseline_futures_n": 197,
+      "baseline_futures_direction": 0.9081632653061225,
+      "baseline_futures_n": 196,
       "baseline_futures_band_bp": 12.5,
       "n_moves": 73,
       "move_accuracy_5class": 0.589041095890411,
@@ -2641,40 +2656,40 @@
           {
             "key": "market_futures",
             "label": "market-implied (fed funds futures)",
-            "n": 197,
+            "n": 196,
             "n_moves": 65,
-            "n_holds": 132,
-            "all_direction": 0.9086294416243654,
+            "n_holds": 131,
+            "all_direction": 0.9081632653061225,
             "move_direction": 0.8307692307692308,
-            "hold_false_alarm": 0.05303030303030303,
+            "hold_false_alarm": 0.05343511450381679,
             "move_5class": null
           }
         ],
         "like_for_like": {
           "basis": "market_futures",
-          "n": 197,
+          "n": 196,
           "n_moves": 65,
-          "n_holds": 132,
+          "n_holds": 131,
           "note": "Every caller rescored on exactly the meetings the futures strip reaches, so the futures column is compared against the others on identical rows.",
           "rows": [
             {
               "key": "model",
               "label": "this model",
-              "n": 197,
+              "n": 196,
               "n_moves": 65,
-              "n_holds": 132,
-              "all_direction": 0.8426395939086294,
+              "n_holds": 131,
+              "all_direction": 0.8469387755102041,
               "move_direction": 0.6461538461538462,
-              "hold_false_alarm": 0.06060606060606061,
+              "hold_false_alarm": 0.05343511450381679,
               "move_5class": 0.5692307692307692
             },
             {
               "key": "always_hold",
               "label": "always say hold",
-              "n": 197,
+              "n": 196,
               "n_moves": 65,
-              "n_holds": 132,
-              "all_direction": 0.6700507614213198,
+              "n_holds": 131,
+              "all_direction": 0.6683673469387755,
               "move_direction": 0,
               "hold_false_alarm": 0,
               "move_5class": null
@@ -2682,34 +2697,34 @@
             {
               "key": "repeat_last",
               "label": "repeat the last action",
-              "n": 197,
+              "n": 196,
               "n_moves": 65,
-              "n_holds": 132,
-              "all_direction": 0.8071065989847716,
+              "n_holds": 131,
+              "all_direction": 0.8112244897959183,
               "move_direction": 0.6615384615384615,
-              "hold_false_alarm": 0.12121212121212122,
+              "hold_false_alarm": 0.11450381679389313,
               "move_5class": null
             },
             {
               "key": "market_proxy",
               "label": "market-implied (1y - funds proxy)",
-              "n": 197,
+              "n": 196,
               "n_moves": 65,
-              "n_holds": 132,
-              "all_direction": 0.6598984771573604,
+              "n_holds": 131,
+              "all_direction": 0.6632653061224489,
               "move_direction": 0.9076923076923077,
-              "hold_false_alarm": 0.4621212121212121,
+              "hold_false_alarm": 0.4580152671755725,
               "move_5class": null
             },
             {
               "key": "market_futures",
               "label": "market-implied (fed funds futures)",
-              "n": 197,
+              "n": 196,
               "n_moves": 65,
-              "n_holds": 132,
-              "all_direction": 0.9086294416243654,
+              "n_holds": 131,
+              "all_direction": 0.9081632653061225,
               "move_direction": 0.8307692307692308,
-              "hold_false_alarm": 0.05303030303030303,
+              "hold_false_alarm": 0.05343511450381679,
               "move_5class": null
             }
           ]
@@ -2743,7 +2758,7 @@
         {
           "bin": "80-100%",
           "n": 40,
-          "predicted": 0.926371475607265,
+          "predicted": 0.9301140065662962,
           "actual": 0.875
         }
       ]
@@ -2753,69 +2768,69 @@
         "p": 57,
         "l2": 2,
         "beta": [
-          -0.23766028215163412,
-          -0.03528415745593696,
-          0.024116282794697033,
-          0.7743410238193307,
-          0.2982383422806156,
-          0.4157909196125222,
-          -0.07595916937652755,
-          0.09625801369663864,
-          -0.03324720115320002,
-          -0.033247201153200116,
-          0.14501673588810002,
-          0.17131641190017188,
-          -0.10605182567673577,
-          0.02256756391356544,
-          0.8338902693787944,
-          0.023786498321119287,
-          0.016147572957948796,
-          -0.04608801936144985,
-          0.15620817862485062,
-          -0.09556747967905181,
-          0.1266058590198157,
-          0.062326281967743924,
-          0.31950539520246857,
-          -0.41664252434043053,
-          -0.05660212807010562,
-          -0.008163287902842814,
-          -0.12868934695395345,
-          -0.09316674221399408,
-          0.32124541994440703,
-          0.005855849826596171,
-          0.004488172173747185,
-          -0.07667533693219014,
-          0.021085003657189128,
-          0.03036924538611426,
-          -0.3720674299129139,
-          -0.14857052852998473,
-          0.2834965577651415,
-          0.14517376627623094,
-          0.4153675092888008,
-          0.7551843365967295,
-          0.7266936225421344,
-          0.5873441780122396,
-          -0.29023422021039347,
-          -0.06918246630713845,
-          -0.018099064172096276,
-          0.013903768538957436,
-          -0.49167540244319563,
-          -0.2352962560691824,
-          0.4097771923225994,
-          0.03346435129518217,
-          0.16892019104060618,
-          -0.008662068747428633,
-          1.5765666884126774,
-          -0.3655592259296204,
-          -0.11242079772119375,
-          0.013433231757187029,
-          0.10806179597102006
+          -0.2185634114588716,
+          -0.02741670182572148,
+          0.025607692226164318,
+          0.8454818663955147,
+          0.2896676420845074,
+          0.3262714566298526,
+          -0.01778849869596542,
+          0.054888892717499936,
+          -0.03587594471742316,
+          -0.035875944717422885,
+          0.13529459282650233,
+          0.1617199708033949,
+          -0.09943101488497733,
+          -0.00023792314372010376,
+          0.8527897192664754,
+          -0.02398507825936455,
+          0.030708664198305327,
+          -0.05156452613365238,
+          0.155912485755943,
+          -0.08681054606694853,
+          0.1325375749730651,
+          0.060759046367687836,
+          0.34070521508061136,
+          -0.4186931021809003,
+          -0.05428255286615435,
+          -0.0003381578098344065,
+          -0.15789933363606803,
+          -0.01911781042174857,
+          0.38369833722916014,
+          -0.015399245118019381,
+          -0.01528041133455099,
+          -0.07099774210608935,
+          0.000002532562377130611,
+          0.029890841041497654,
+          -0.3257839691770883,
+          -0.10578393456401487,
+          0.2700591301980502,
+          0.1504829011368497,
+          0.4175766314944478,
+          0.8057360011902102,
+          0.7655057451986804,
+          0.5717969884390401,
+          -0.28892741308194025,
+          -0.08850474044927766,
+          0.006222085005012997,
+          0.045792524333234066,
+          -0.4632125971254651,
+          -0.25518001179615435,
+          0.4573883014676936,
+          0.01621176311544779,
+          0.16575549611279025,
+          -0.05788001850180792,
+          1.4025982133202908,
+          -0.355448635010344,
+          -0.18189275480157846,
+          0.027410043037370498,
+          0.11652770689168661
         ],
         "a": [
-          -8.215486606705902,
-          1.22271687247591,
-          2.1384394921133527,
-          1.6315078809680712
+          -8.050712390647904,
+          1.2101199573518215,
+          2.116153880095089,
+          1.6057867286026175
         ],
         "columns": [
           "level",
@@ -2991,7 +3006,7 @@
           3.0428321712844832,
           -8.88065362718432,
           10.57596248282291,
-          2.2231165283014707,
+          2.3363319979435686,
           0.20724594873663854,
           0.04892629913076344,
           0.0782312925170068,
@@ -3050,7 +3065,7 @@
           10.884751320339138,
           12.207219909137317,
           41.67467241177447,
-          22.30279063243988,
+          22.391058044331388,
           0.1304947815995887,
           0.11339345890217087,
           0.2689930678535648,
@@ -3058,7 +3073,7 @@
         ]
       },
       "meta": {
-        "trained": "2026-11-29T21:39:13",
+        "trained": "2026-12-01T11:06:19",
         "n_meetings": 294,
         "train_from": "1990-02-07",
         "train_to": "2026-10-28",

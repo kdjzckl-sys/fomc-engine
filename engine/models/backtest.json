@@ -4,14 +4,14 @@
  "to": "2026-10-28",
  "accuracy_5class": 0.8205128205128205,
  "accuracy_direction": 0.8418803418803419,
- "log_loss": 0.4989477941094407,
- "brier": 0.2669573923946189,
- "mae_bp": 6.8219855794975475,
+ "log_loss": 0.5072275556065314,
+ "brier": 0.2682434540441636,
+ "mae_bp": 6.861777715413558,
  "baseline_always_hold": 0.688034188034188,
  "baseline_market_direction": 0.6581196581196581,
  "baseline_persistence": 0.7863247863247863,
- "baseline_futures_direction": 0.9086294416243654,
- "baseline_futures_n": 197,
+ "baseline_futures_direction": 0.9081632653061225,
+ "baseline_futures_n": 196,
  "baseline_futures_band_bp": 12.5,
  "n_moves": 73,
  "move_accuracy_5class": 0.589041095890411,
@@ -71,40 +71,40 @@
    {
     "key": "market_futures",
     "label": "market-implied (fed funds futures)",
-    "n": 197,
+    "n": 196,
     "n_moves": 65,
-    "n_holds": 132,
-    "all_direction": 0.9086294416243654,
+    "n_holds": 131,
+    "all_direction": 0.9081632653061225,
     "move_direction": 0.8307692307692308,
-    "hold_false_alarm": 0.05303030303030303,
+    "hold_false_alarm": 0.05343511450381679,
     "move_5class": null
    }
   ],
   "like_for_like": {
    "basis": "market_futures",
-   "n": 197,
+   "n": 196,
    "n_moves": 65,
-   "n_holds": 132,
+   "n_holds": 131,
    "note": "Every caller rescored on exactly the meetings the futures strip reaches, so the futures column is compared against the others on identical rows.",
    "rows": [
     {
      "key": "model",
      "label": "this model",
-     "n": 197,
+     "n": 196,
      "n_moves": 65,
-     "n_holds": 132,
-     "all_direction": 0.8426395939086294,
+     "n_holds": 131,
+     "all_direction": 0.8469387755102041,
      "move_direction": 0.6461538461538462,
-     "hold_false_alarm": 0.06060606060606061,
+     "hold_false_alarm": 0.05343511450381679,
      "move_5class": 0.5692307692307692
     },
     {
      "key": "always_hold",
      "label": "always say hold",
-     "n": 197,
+     "n": 196,
      "n_moves": 65,
-     "n_holds": 132,
-     "all_direction": 0.6700507614213198,
+     "n_holds": 131,
+     "all_direction": 0.6683673469387755,
      "move_direction": 0.0,
      "hold_false_alarm": 0.0,
      "move_5class": null
@@ -112,34 +112,34 @@
     {
      "key": "repeat_last",
      "label": "repeat the last action",
-     "n": 197,
+     "n": 196,
      "n_moves": 65,
-     "n_holds": 132,
-     "all_direction": 0.8071065989847716,
+     "n_holds": 131,
+     "all_direction": 0.8112244897959183,
      "move_direction": 0.6615384615384615,
-     "hold_false_alarm": 0.12121212121212122,
+     "hold_false_alarm": 0.11450381679389313,
      "move_5class": null
     },
     {
      "key": "market_proxy",
      "label": "market-implied (1y - funds proxy)",
-     "n": 197,
+     "n": 196,
      "n_moves": 65,
-     "n_holds": 132,
-     "all_direction": 0.6598984771573604,
+     "n_holds": 131,
+     "all_direction": 0.6632653061224489,
      "move_direction": 0.9076923076923077,
-     "hold_false_alarm": 0.4621212121212121,
+     "hold_false_alarm": 0.4580152671755725,
      "move_5class": null
     },
     {
      "key": "market_futures",
      "label": "market-implied (fed funds futures)",
-     "n": 197,
+     "n": 196,
      "n_moves": 65,
-     "n_holds": 132,
-     "all_direction": 0.9086294416243654,
+     "n_holds": 131,
+     "all_direction": 0.9081632653061225,
      "move_direction": 0.8307692307692308,
-     "hold_false_alarm": 0.05303030303030303,
+     "hold_false_alarm": 0.05343511450381679,
      "move_5class": null
     }
    ]
@@ -173,7 +173,7 @@
   {
    "bin": "80-100%",
    "n": 40,
-   "predicted": 0.926371475607265,
+   "predicted": 0.9301140065662962,
    "actual": 0.875
   }
  ],
@@ -4610,19 +4610,19 @@
    "actual": 0,
    "actual_bp": 0.0,
    "probs": [
-    1.272347892194268e-06,
-    3.644228543098169e-05,
-    0.1748986852228579,
-    0.8001231003679743,
-    0.02494049977584467
+    1.5514393026811622e-07,
+    4.4437426754520736e-06,
+    0.025197446861610854,
+    0.8014006234671126,
+    0.1733973307846708
    ],
    "pred": 1,
-   "exp_bp": 21.560868166310613,
+   "exp_bp": 30.872227970657214,
    "zlb": false,
    "mkt_1y": 0.5928571428571434,
    "prev_label": 1,
-   "ff_priced_bp": 3.0003662109375107,
-   "ff_source": "futures"
+   "ff_priced_bp": 36.28571428571427,
+   "ff_source": "proxy"
   }
  ]
 }
