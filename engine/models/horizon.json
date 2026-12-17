@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T10:02:14",
+ "built": "2026-12-17T02:45:10",
  "rule": "market takes the headline at horizons where, on the same meetings, it called direction more often than the model; handoff_days is the longest horizon out to which that holds at every measured horizon",
  "band_bp": 12.5,
  "horizons": [
@@ -20,13 +20,13 @@
   {
    "horizon_days": 7,
    "n_scored": 234,
-   "model_direction_all": 0.8333333333333334,
+   "model_direction_all": 0.8376068376068376,
    "n": 188,
    "n_moves": 62,
    "n_holds": 126,
-   "model_direction": 0.8404255319148937,
+   "model_direction": 0.8457446808510638,
    "market_direction": 0.9574468085106383,
-   "model_move_direction": 0.6290322580645161,
+   "model_move_direction": 0.6451612903225806,
    "market_move_direction": 0.9516129032258065,
    "model_false_alarm": 0.05555555555555555,
    "market_false_alarm": 0.03968253968253968
