@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T02:48:53.231Z",
+  "generated_at": "2026-12-26T02:40:29.023Z",
   "engine": {
-    "trained": "2026-12-25T02:44:09",
+    "trained": "2026-12-26T02:32:34",
     "train_to": "2026-12-09",
     "n_meetings": 295
   },
@@ -9,21 +9,21 @@
     "meeting": "2027-01-27",
     "start": "2027-01-26",
     "sep": false,
-    "days_away": 33,
+    "days_away": 32,
     "current_target_upper": 4.25,
     "probs": {
-      "cut50+": 0.000009759292685370017,
-      "cut25": 0.000264063308926882,
-      "hold": 0.5387141670229333,
-      "hike25": 0.4555712489290481,
-      "hike50+": 0.0054407614464063725
+      "cut50+": 0.00000970303133335719,
+      "cut25": 0.00026254142464686317,
+      "hold": 0.5372788042157249,
+      "hike25": 0.45697681489097763,
+      "hike50+": 0.005472136437317254
     },
-    "p_cut": 0.000273822601612252,
-    "p_hold": 0.5387141670229333,
-    "p_hike": 0.4610120103754545,
-    "expected_bp": 11.722117275110593,
-    "implied_target_upper": 4.367,
-    "latent": 3.4489576496741248,
+    "p_cut": 0.00027224445598022037,
+    "p_hold": 0.5372788042157249,
+    "p_hike": 0.4624489513282949,
+    "expected_bp": 11.759258924532263,
+    "implied_target_upper": 4.368,
+    "latent": 3.4547392876914005,
     "drivers_tightening": [
       {
         "feature": "ff_exp_move_bp",
@@ -190,8 +190,8 @@
       "credit_chg": 0.14714285714285746,
       "vix": 20.197499999999998,
       "nfci": -0.438,
-      "equity_3m": -5.471940466375436,
-      "equity_drawdown": -9.315000893119507,
+      "equity_3m": -4.874496795618666,
+      "equity_drawdown": -8.741846434895207,
       "oil_yoy": 37.92424726034687,
       "ff_exp_move_bp": 21.500335693359407,
       "ff_p_cut": 0.028612500000000006,
@@ -200,11 +200,11 @@
       "days_since_prev": 49
     },
     "model": {
-      "trained": "2026-12-25T02:44:09",
+      "trained": "2026-12-26T02:32:34",
       "n_meetings": 295,
       "train_to": "2026-12-09"
     },
-    "as_of": "2026-12-25T02:48:52",
+    "as_of": "2026-12-26T02:40:27",
     "market": {
       "exp_move_bp": 21.500335693359407,
       "source": "futures",
@@ -220,8 +220,8 @@
     },
     "model_call": "hold",
     "handoff": {
-      "horizon_days": 32,
-      "days_to_meeting": 33,
+      "horizon_days": 31,
+      "days_to_meeting": 32,
       "handoff_days": 28,
       "handoff_date": "2026-12-29",
       "headline_source": "model",
@@ -333,21 +333,21 @@
       "meeting": "2027-01-27",
       "start": "2027-01-26",
       "sep": false,
-      "days_away": 33,
+      "days_away": 32,
       "current_target_upper": 4.25,
       "probs": {
-        "cut50+": 0.000009759292685370017,
-        "cut25": 0.000264063308926882,
-        "hold": 0.5387141670229333,
-        "hike25": 0.4555712489290481,
-        "hike50+": 0.0054407614464063725
+        "cut50+": 0.00000970303133335719,
+        "cut25": 0.00026254142464686317,
+        "hold": 0.5372788042157249,
+        "hike25": 0.45697681489097763,
+        "hike50+": 0.005472136437317254
       },
-      "p_cut": 0.000273822601612252,
-      "p_hold": 0.5387141670229333,
-      "p_hike": 0.4610120103754545,
-      "expected_bp": 11.722117275110593,
-      "implied_target_upper": 4.367,
-      "latent": 3.4489576496741248,
+      "p_cut": 0.00027224445598022037,
+      "p_hold": 0.5372788042157249,
+      "p_hike": 0.4624489513282949,
+      "expected_bp": 11.759258924532263,
+      "implied_target_upper": 4.368,
+      "latent": 3.4547392876914005,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -514,8 +514,8 @@
         "credit_chg": 0.14714285714285746,
         "vix": 20.197499999999998,
         "nfci": -0.438,
-        "equity_3m": -5.471940466375436,
-        "equity_drawdown": -9.315000893119507,
+        "equity_3m": -4.874496795618666,
+        "equity_drawdown": -8.741846434895207,
         "oil_yoy": 37.92424726034687,
         "ff_exp_move_bp": 21.500335693359407,
         "ff_p_cut": 0.028612500000000006,
@@ -524,11 +524,11 @@
         "days_since_prev": 49
       },
       "model": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_to": "2026-12-09"
       },
-      "as_of": "2026-12-25T02:48:52",
+      "as_of": "2026-12-26T02:40:27",
       "market": {
         "exp_move_bp": 21.500335693359407,
         "source": "futures",
@@ -544,8 +544,8 @@
       },
       "model_call": "hold",
       "handoff": {
-        "horizon_days": 32,
-        "days_to_meeting": 33,
+        "horizon_days": 31,
+        "days_to_meeting": 32,
         "handoff_days": 28,
         "handoff_date": "2026-12-29",
         "headline_source": "model",
@@ -657,21 +657,21 @@
       "meeting": "2027-03-17",
       "start": "2027-03-16",
       "sep": true,
-      "days_away": 82,
+      "days_away": 81,
       "current_target_upper": 4.25,
       "probs": {
-        "cut50+": 2.685262469896257e-7,
-        "cut25": 0.000007267618524554276,
-        "hold": 0.031158424254305043,
-        "hike25": 0.8029861326527237,
-        "hike50+": 0.16584790694819973
+        "cut50+": 2.670088453613765e-7,
+        "cut25": 0.000007226550607849429,
+        "hold": 0.030987811329437145,
+        "hike25": 0.8023713335054646,
+        "hike50+": 0.16663336160564501
       },
-      "p_cut": 0.0000075361447715439015,
-      "p_hold": 0.031158424254305043,
-      "p_hike": 0.9688340396009234,
-      "expected_bp": 30.439949027227023,
-      "implied_target_upper": 4.554,
-      "latent": 7.041993683185286,
+      "p_cut": 0.000007493559453210805,
+      "p_hold": 0.030987811329437145,
+      "p_hike": 0.9690046951111096,
+      "expected_bp": 30.473671086171397,
+      "implied_target_upper": 4.555,
+      "latent": 7.047660561479487,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -838,8 +838,8 @@
         "credit_chg": 0.012857142857142678,
         "vix": 20.197499999999998,
         "nfci": -0.438,
-        "equity_3m": 8.320324688842028,
-        "equity_drawdown": -9.315000893119507,
+        "equity_3m": 9.00493931775701,
+        "equity_drawdown": -8.741846434895207,
         "oil_yoy": 0.6906372374510639,
         "ff_exp_move_bp": 66.42911202566975,
         "ff_p_cut": 0.028612500000000006,
@@ -848,11 +848,11 @@
         "days_since_prev": 98
       },
       "model": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_to": "2026-12-09"
       },
-      "as_of": "2026-12-25T02:48:52",
+      "as_of": "2026-12-26T02:40:27",
       "market": {
         "exp_move_bp": 66.42911202566975,
         "source": "futures",
@@ -868,8 +868,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 81,
-        "days_to_meeting": 82,
+        "horizon_days": 80,
+        "days_to_meeting": 81,
         "handoff_days": 28,
         "handoff_date": "2027-02-16",
         "headline_source": "model",
@@ -968,21 +968,21 @@
       "meeting": "2027-04-28",
       "start": "2027-04-27",
       "sep": false,
-      "days_away": 124,
+      "days_away": 123,
       "current_target_upper": 4.25,
       "probs": {
-        "cut50+": 0.0000014385110919381527,
-        "cut25": 0.00003893178677268325,
-        "hold": 0.14695668554858818,
-        "hike25": 0.8172170994454394,
-        "hike50+": 0.03578584470810775
+        "cut50+": 0.0000014290936860052073,
+        "cut25": 0.00003867692482727395,
+        "hold": 0.14613528253059027,
+        "hike25": 0.8178114383992436,
+        "hike50+": 0.03601317305165286
       },
-      "p_cut": 0.000040370297864621404,
-      "p_hold": 0.14695668554858818,
-      "p_hike": 0.8530029441535472,
-      "expected_bp": 22.665979578780156,
+      "p_cut": 0.00004010601851327915,
+      "p_hold": 0.14613528253059027,
+      "p_hike": 0.8538246114508965,
+      "expected_bp": 22.69505303423334,
       "implied_target_upper": 4.477,
-      "latent": 5.36357728279329,
+      "latent": 5.370145449623108,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1150,7 +1150,7 @@
         "vix": 20.197499999999998,
         "nfci": -0.438,
         "equity_3m": 0,
-        "equity_drawdown": -9.315000893119507,
+        "equity_drawdown": -8.741846434895207,
         "oil_yoy": -13.490225550768564,
         "ff_exp_move_bp": 48.9997253417969,
         "ff_p_cut": 0.028612500000000006,
@@ -1159,11 +1159,11 @@
         "days_since_prev": 140
       },
       "model": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_to": "2026-12-09"
       },
-      "as_of": "2026-12-25T02:48:52",
+      "as_of": "2026-12-26T02:40:28",
       "market": {
         "exp_move_bp": 48.9997253417969,
         "source": "futures",
@@ -1179,8 +1179,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 123,
-        "days_to_meeting": 124,
+        "horizon_days": 122,
+        "days_to_meeting": 123,
         "handoff_days": 28,
         "handoff_date": "2027-03-30",
         "headline_source": "model",
@@ -1279,21 +1279,21 @@
       "meeting": "2027-06-09",
       "start": "2027-06-08",
       "sep": true,
-      "days_away": 166,
+      "days_away": 165,
       "current_target_upper": 4.25,
       "probs": {
-        "cut50+": 1.5032662449864655e-7,
-        "cut25": 0.000004068578760379292,
-        "hold": 0.017685819906072323,
-        "hike25": 0.7202339511369308,
-        "hike50+": 0.26207601005161196
+        "cut50+": 1.4934248981585056e-7,
+        "cut25": 0.000004041943341011011,
+        "hold": 0.017572072660563508,
+        "hike25": 0.7190755103842018,
+        "hike50+": 0.26334822566940386
       },
-      "p_cut": 0.000004218905384877939,
-      "p_hold": 0.017685819906072323,
-      "p_hike": 0.9823099611885427,
-      "expected_bp": 34.38548829676598,
+      "p_cut": 0.000004191285830826861,
+      "p_hold": 0.017572072660563508,
+      "p_hike": 0.9824237360536057,
+      "expected_bp": 34.43604148145364,
       "implied_target_upper": 4.594,
-      "latent": 7.622132041263565,
+      "latent": 7.628700208093382,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1461,7 +1461,7 @@
         "vix": 20.197499999999998,
         "nfci": -0.438,
         "equity_3m": 0,
-        "equity_drawdown": -9.315000893119507,
+        "equity_drawdown": -8.741846434895207,
         "oil_yoy": -14.28524199947102,
         "ff_exp_move_bp": 79.99956403459825,
         "ff_p_cut": 0.028612500000000006,
@@ -1470,11 +1470,11 @@
         "days_since_prev": 182
       },
       "model": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_to": "2026-12-09"
       },
-      "as_of": "2026-12-25T02:48:52",
+      "as_of": "2026-12-26T02:40:28",
       "market": {
         "exp_move_bp": 79.99956403459825,
         "source": "futures",
@@ -1490,8 +1490,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 165,
-        "days_to_meeting": 166,
+        "horizon_days": 164,
+        "days_to_meeting": 165,
         "handoff_days": 28,
         "handoff_date": "2027-05-11",
         "headline_source": "model",
@@ -1590,21 +1590,21 @@
       "meeting": "2027-07-28",
       "start": "2027-07-27",
       "sep": false,
-      "days_away": 215,
+      "days_away": 214,
       "current_target_upper": 4.25,
       "probs": {
-        "cut50+": 5.830931160043415e-7,
-        "cut25": 0.000015781179559524103,
-        "hold": 0.06527541396175307,
-        "hike25": 0.8508269150566665,
-        "hike50+": 0.08388130670890492
+        "cut50+": 5.792758154166431e-7,
+        "cut25": 0.000015677867541257496,
+        "hold": 0.06487581668871385,
+        "hike25": 0.8507205056892312,
+        "hike50+": 0.0843874204786983
       },
-      "p_cut": 0.000016364272675528445,
-      "p_hold": 0.06527541396175307,
-      "p_hike": 0.9347082217655714,
-      "expected_bp": 26.512823572914478,
+      "p_cut": 0.00001625714335667414,
+      "p_hold": 0.06487581668871385,
+      "p_hike": 0.9351079261679295,
+      "expected_bp": 26.541798270722428,
       "implied_target_upper": 4.515,
-      "latent": 6.26659513964022,
+      "latent": 6.273163306470037,
       "drivers_tightening": [
         {
           "feature": "ff_exp_move_bp",
@@ -1772,7 +1772,7 @@
         "vix": 20.197499999999998,
         "nfci": -0.438,
         "equity_3m": 0,
-        "equity_drawdown": -9.315000893119507,
+        "equity_drawdown": -8.741846434895207,
         "oil_yoy": -0.24084729878164346,
         "ff_exp_move_bp": 62.0002136230469,
         "ff_p_cut": 0.028612500000000006,
@@ -1781,11 +1781,11 @@
         "days_since_prev": 231
       },
       "model": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_to": "2026-12-09"
       },
-      "as_of": "2026-12-25T02:48:53",
+      "as_of": "2026-12-26T02:40:28",
       "market": {
         "exp_move_bp": 62.0002136230469,
         "source": "futures",
@@ -1801,8 +1801,8 @@
       },
       "model_call": "hike",
       "handoff": {
-        "horizon_days": 214,
-        "days_to_meeting": 215,
+        "horizon_days": 213,
+        "days_to_meeting": 214,
         "handoff_days": 28,
         "handoff_date": "2027-06-29",
         "headline_source": "model",
@@ -1899,7 +1899,7 @@
     }
   ],
   "watch": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "current_target_upper": 4.25,
     "current_range": "400-425",
     "effr_start": 4.14,
@@ -1911,7 +1911,7 @@
         "start": "2027-01-26",
         "sep": false,
         "effective": "2027-01-28",
-        "days_away": 33,
+        "days_away": 32,
         "contract": "ZQG27",
         "contract_month": "2027-02",
         "contract_price": 95.645,
@@ -1964,7 +1964,7 @@
         "start": "2027-03-16",
         "sep": true,
         "effective": "2027-03-18",
-        "days_away": 82,
+        "days_away": 81,
         "contract": "ZQH27",
         "contract_month": "2027-03",
         "contract_price": 95.56,
@@ -2024,7 +2024,7 @@
         "start": "2027-04-27",
         "sep": false,
         "effective": "2027-04-29",
-        "days_away": 124,
+        "days_away": 123,
         "contract": "ZQK27",
         "contract_month": "2027-05",
         "contract_price": 95.37,
@@ -2091,7 +2091,7 @@
         "start": "2027-06-08",
         "sep": true,
         "effective": "2027-06-10",
-        "days_away": 166,
+        "days_away": 165,
         "contract": "ZQM27",
         "contract_month": "2027-06",
         "contract_price": 95.3,
@@ -2165,7 +2165,7 @@
         "start": "2027-07-27",
         "sep": false,
         "effective": "2027-07-29",
-        "days_away": 215,
+        "days_away": 214,
         "contract": "ZQQ27",
         "contract_month": "2027-08",
         "contract_price": 95.24,
@@ -2246,77 +2246,85 @@
         "start": "2027-09-14",
         "sep": true,
         "effective": "2027-09-16",
-        "days_away": 264,
+        "days_away": 263,
         "contract": "ZQU27",
         "contract_month": "2027-09",
-        "contract_price": 95.24,
-        "contract_rate": 4.760002136230469,
+        "contract_price": 95.235,
+        "contract_rate": 4.7649993896484375,
         "quote_date": "2026-12-24",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
         "rate_in": 4.760002136230469,
         "rate_in_source": "anchor month 2027-08 (ZQQ27)",
-        "implied_effr": 4.760002136230469,
-        "move_bp": 0,
-        "cum_bp": 62.0002136230469,
-        "tree_mean_bp": 62.00021399999999,
-        "implied_target_upper": 4.87,
+        "implied_effr": 4.769996643066406,
+        "move_bp": 0.99945068359375,
+        "cum_bp": 62.99966430664065,
+        "tree_mean_bp": 62.99966499999999,
+        "implied_target_upper": 4.88,
         "this_meeting": {
           "p_cut": 0,
-          "p_hold": 1,
-          "p_hike": 0,
+          "p_hold": 0.96002196,
+          "p_hike": 0.03997804,
           "outcomes": {
-            "0": 1
+            "0": 0.96002196,
+            "25": 0.03997804
           }
         },
         "vs_today": {
           "p_lower": 0,
-          "p_unchanged": 0.011926206877666507,
-          "p_higher": 0.9880737931223333
+          "p_unchanged": 0.011449420502062881,
+          "p_higher": 0.9885505794979371
         },
         "ranges": [
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 150,
+            "p": 0.0004313589530729722
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 125,
-            "p": 0.010789897480541122
+            "p": 0.015191363700424136
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 100,
-            "p": 0.12088699628486005
+            "p": 0.1302557068684527
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 75,
-            "p": 0.3552334170596809
+            "p": 0.35604952624650127
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 50,
-            "p": 0.37564735398155985
+            "p": 0.36564759783664075
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 25,
-            "p": 0.12551612831569145
+            "p": 0.12097502589284524
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 0,
-            "p": 0.011926206877666507
+            "p": 0.011449420502062881
           }
         ],
         "most_likely": "450-475"
@@ -2326,85 +2334,92 @@
         "start": "2027-10-26",
         "sep": false,
         "effective": "2027-10-28",
-        "days_away": 306,
+        "days_away": 305,
         "contract": "ZQX27",
         "contract_month": "2027-11",
-        "contract_price": 95.265,
-        "contract_rate": 4.7350006103515625,
+        "contract_price": 95.26,
+        "contract_rate": 4.739997863769531,
         "quote_date": "2026-12-24",
         "stale": false,
         "method": "next-month contract, outright",
         "next_month_has_meeting": true,
-        "rate_in": 4.760002136230469,
+        "rate_in": 4.769996643066406,
         "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.7350006103515625,
-        "move_bp": -2.500152587890625,
-        "cum_bp": 59.50006103515628,
-        "tree_mean_bp": 59.50006100000001,
-        "implied_target_upper": 4.845,
+        "implied_effr": 4.739997863769531,
+        "move_bp": -2.9998779296875,
+        "cum_bp": 59.99978637695315,
+        "tree_mean_bp": 59.999787000000005,
+        "implied_target_upper": 4.85,
         "this_meeting": {
-          "p_cut": 0.10000611999999998,
-          "p_hold": 0.89999388,
+          "p_cut": 0.11999512000000001,
+          "p_hold": 0.88000488,
           "p_hike": 0,
           "outcomes": {
-            "0": 0.89999388,
-            "-25": 0.10000611999999998
+            "0": 0.88000488,
+            "-25": 0.11999512000000001
           }
         },
         "vs_today": {
-          "p_lower": 0.001192693676152742,
-          "p_unchanged": 0.0232858941917882,
-          "p_higher": 0.9755214121320592
+          "p_lower": 0.001373874587075496,
+          "p_unchanged": 0.02459195866400246,
+          "p_higher": 0.9740341667489221
         },
         "ranges": [
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 150,
+            "p": 0.0003795979837359066
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 125,
-            "p": 0.009710841698314432
+            "p": 0.013420235159565166
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 100,
-            "p": 0.10987661261018351
+            "p": 0.11644854720228394
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 75,
-            "p": 0.33179734078210377
+            "p": 0.32895536979497403
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 50,
-            "p": 0.37360583535607805
+            "p": 0.3644958760844134
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 25,
-            "p": 0.1505307816853794
+            "p": 0.15033454052394965
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 0,
-            "p": 0.0232858941917882
+            "p": 0.02459195866400246
           },
           {
             "lower": 3.75,
             "upper": 4,
             "label": "375-400",
             "change_bp": -25,
-            "p": 0.001192693676152742
+            "p": 0.001373874587075496
           }
         ],
         "most_likely": "450-475"
@@ -2414,22 +2429,22 @@
         "start": "2027-11-16",
         "sep": true,
         "effective": "2027-11-18",
-        "days_away": 327,
+        "days_away": 326,
         "contract": "ZQX27",
         "contract_month": "2027-11",
-        "contract_price": 95.265,
-        "contract_rate": 4.7350006103515625,
+        "contract_price": 95.26,
+        "contract_rate": 4.739997863769531,
         "quote_date": "2026-12-24",
         "stale": false,
         "method": "meeting-month weighting",
         "next_month_has_meeting": false,
-        "rate_in": 4.7350006103515625,
+        "rate_in": 4.739997863769531,
         "rate_in_source": "previous meeting's implied rate",
-        "implied_effr": 4.7350006103515625,
+        "implied_effr": 4.739997863769531,
         "move_bp": 0,
-        "cum_bp": 59.50006103515628,
-        "tree_mean_bp": 59.500061,
-        "implied_target_upper": 4.845,
+        "cum_bp": 59.99978637695315,
+        "tree_mean_bp": 59.999787000000005,
+        "implied_target_upper": 4.85,
         "this_meeting": {
           "p_cut": 0,
           "p_hold": 1,
@@ -2439,59 +2454,66 @@
           }
         },
         "vs_today": {
-          "p_lower": 0.0011926936761527417,
-          "p_unchanged": 0.023285894191788198,
-          "p_higher": 0.975521412132059
+          "p_lower": 0.001373874587075496,
+          "p_unchanged": 0.02459195866400246,
+          "p_higher": 0.9740341667489221
         },
         "ranges": [
+          {
+            "lower": 5.5,
+            "upper": 5.75,
+            "label": "550-575",
+            "change_bp": 150,
+            "p": 0.0003795979837359066
+          },
           {
             "lower": 5.25,
             "upper": 5.5,
             "label": "525-550",
             "change_bp": 125,
-            "p": 0.00971084169831443
+            "p": 0.013420235159565166
           },
           {
             "lower": 5,
             "upper": 5.25,
             "label": "500-525",
             "change_bp": 100,
-            "p": 0.10987661261018349
+            "p": 0.11644854720228394
           },
           {
             "lower": 4.75,
             "upper": 5,
             "label": "475-500",
             "change_bp": 75,
-            "p": 0.3317973407821037
+            "p": 0.32895536979497403
           },
           {
             "lower": 4.5,
             "upper": 4.75,
             "label": "450-475",
             "change_bp": 50,
-            "p": 0.373605835356078
+            "p": 0.3644958760844134
           },
           {
             "lower": 4.25,
             "upper": 4.5,
             "label": "425-450",
             "change_bp": 25,
-            "p": 0.15053078168537937
+            "p": 0.15033454052394965
           },
           {
             "lower": 4,
             "upper": 4.25,
             "label": "400-425",
             "change_bp": 0,
-            "p": 0.023285894191788198
+            "p": 0.02459195866400246
           },
           {
             "lower": 3.75,
             "upper": 4,
             "label": "375-400",
             "change_bp": -25,
-            "p": 0.0011926936761527417
+            "p": 0.001373874587075496
           }
         ],
         "most_likely": "450-475"
@@ -2536,9 +2558,9 @@
           "meeting": "2027-11-17",
           "options_p_higher": 0.7469,
           "options_p_lower": 0.195,
-          "futures_p_higher": 0.975521412132059,
-          "futures_p_lower": 0.0011926936761527417,
-          "gap_higher": 0.228621412132059
+          "futures_p_higher": 0.9740341667489221,
+          "futures_p_lower": 0.001373874587075496,
+          "gap_higher": 0.22713416674892206
         }
       ]
     }
@@ -3034,7 +3056,7 @@
         ]
       },
       "meta": {
-        "trained": "2026-12-25T02:44:09",
+        "trained": "2026-12-26T02:32:34",
         "n_meetings": 295,
         "train_from": "1990-02-07",
         "train_to": "2026-12-09",
